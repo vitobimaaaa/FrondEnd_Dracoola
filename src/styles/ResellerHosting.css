@@ -647,88 +647,52 @@
     color: #a3a3a3;
     font-size: 0.93rem;
     line-height: 1.7;
-    margin-bottom: 4px;
-}
+    margin-bottom: 4px; }
 
+    
 @media (max-width: 1200px) {
     .reseller-features-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
+        grid-template-columns: repeat(3, 1fr);} }
 
 @media (max-width: 992px) {
     .reseller-hero-title {
-        font-size: 3rem;
-    }
-
+        font-size: 3rem;}
     .reseller-hero-subtitle {
-        font-size: 1.35rem;
-    }
-
+        font-size: 1.35rem;}
     .reseller-plans-grid {
         grid-template-columns: 1fr;
-        max-width: 480px;
-    }
-
+        max-width: 480px;}
     .reseller-plan-card.popular {
-        transform: scale(1);
-    }
-
+        transform: scale(1);}
     .reseller-plan-card.popular:hover {
-        transform: translateY(-6px);
-    }
-
+        transform: translateY(-6px);}
     .reseller-features-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
+        grid-template-columns: repeat(2, 1fr);} }
 
 @media (max-width: 768px) {
     .reseller-hero-new {
-        padding: 100px 0 50px;
-    }
-
+        padding: 100px 0 50px;}
     .reseller-hero-title {
-        font-size: 2.4rem;
-    }
-
+        font-size: 2.4rem;}
     .reseller-hero-subtitle {
-        font-size: 1.2rem;
-    }
-
+        font-size: 1.2rem;}
     .reseller-hero-desc {
-        font-size: 0.98rem;
-    }
-
+        font-size: 0.98rem;}
     .reseller-features-grid {
-        grid-template-columns: 1fr;
-    }
-
+        grid-template-columns: 1fr;}
     .reseller-tech-logos {
-        gap: 20px;
-    }
-
+        gap: 20px;}
     .reseller-tech-img {
-        height: 30px;
-    }
-}
+        height: 30px;}}
 
 @media (max-width: 480px) {
     .reseller-hero-title {
-        font-size: 2rem;
-    }
-
+        font-size: 2rem;}
     .reseller-section-title {
-        font-size: 1.8rem;
-    }
-
+        font-size: 1.8rem;}
     .reseller-faq-question {
         padding: 14px 16px;
-        font-size: 0.95rem;
-    }
-
+        font-size: 0.95rem;}
     .reseller-faq-answer-inner p {
         padding: 0 16px 16px 44px;
-        font-size: 0.88rem;
-    }
-}
+        font-size: 0.88rem;} }
