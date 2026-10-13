@@ -146,8 +146,8 @@ export default function TermsContent() {
             
             <div classname="terms-point">
                 <h3 classname="terms-point-title">13. Perubahan Kebijakan</h3>
-                <P> Dracoola berhak mengubah kebijakan setiap saat tanpa memberitahu pelanggan
-                </P>
+                <p> Dracoola berhak mengubah kebijakan setiap saat tanpa memberitahu pelanggan
+                </p>
             </div>
         </section>
     )
