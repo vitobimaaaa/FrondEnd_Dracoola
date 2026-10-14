@@ -6,9 +6,7 @@
     align-items: center;
     background-color: #040404;
     overflow: hidden;
-    padding: 175px 0 90px;
-}
-
+    padding: 175px 0 90px;}
 .reseller-hero-bg {
     position: absolute;
     top: 0;
@@ -19,17 +17,13 @@
     background-size: cover;
     background-position: right center;
     background-repeat: no-repeat;
-    z-index: 1;
-}
-
+    z-index: 1;}
 .reseller-hero-bg::before {
     content: '';
     position: absolute;
     inset: 0;
     background: linear-gradient(to right, #040404 0%, rgba(4, 4, 4, 0.6) 20%, transparent 50%);
-    z-index: 2;
-}
-
+    z-index: 2;}
 .reseller-hero-bg::after {
     content: '';
     position: absolute;
@@ -38,52 +32,37 @@
     width: 100%;
     height: 150px;
     background: linear-gradient(to top, var(--bg-primary, #0a0a0a), transparent);
-    z-index: 3;
-}
-
+    z-index: 3;}
 .reseller-hero-content {
     position: relative;
     z-index: 10;
     width: 100%;
     display: flex;
-    flex-direction: column;
-}
-
+    flex-direction: column;}
 .reseller-hero-text {
     max-width: 720px;
     margin-top: 35px;
-    margin-bottom: 30px;
-}
-
+    margin-bottom: 30px;}
 .reseller-breadcrumbs {
     color: #888888;
     font-size: 0.88rem;
     margin-bottom: 25px;
-    font-weight: 500;
-}
-
+    font-weight: 500;}
 .reseller-breadcrumbs .crumb-link {
     color: #aaaaaa;
     text-decoration: none;
-    transition: color 0.2s ease;
-}
-
+    transition: color 0.2s ease;}
 .reseller-breadcrumbs .crumb-link:hover {
-    color: var(--gold-light, #e8c86e);
-}
-
+    color:#8D8C6B;}
 .reseller-breadcrumbs .crumb-separator {
     margin: 0 8px;
-    color: #555;
-}
-
+    color: #555;}
 .reseller-breadcrumbs .crumb-current {
-    color: var(--gold-primary, #c8a44e);
-    font-weight: 600;
-}
+    color: #8D8C6B;
+    font-weight: 600;}
 
 .reseller-hero-title {
-    font-size: 4.9rem;
+    font-size: 5.0rem;
     line-height: 1.1;
     font-family: 'Passion One', var(--font-display, serif);
     font-weight: 690;
@@ -95,13 +74,13 @@
 }
 
 .reseller-hero-title-mobile {
-    font-size: 4.9rem;
+    font-size: 5.0rem;
     line-height: 0.5;
     font-family: 'Passion One', var(--font-display, serif);
     font-weight: 690;
     color: #C29F73;
     letter-spacing: 1.1px;
-    margin-bottom: 29px;
+    margin-bottom: 35px;
     text-transform: uppercase;
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
 }
@@ -173,7 +152,7 @@
     height: 44px;
     background: rgba(218, 183, 103, 0.12);
     border: 1px solid rgba(200, 164, 78, 0.25);
-    color: #b79025;
+    color: #8D8C6B;
     border-radius: 10px;
     display: flex;
     align-items: center;
@@ -190,7 +169,7 @@
 .reseller-feature-card h4 {
     font-size: 1.05rem;
     font-family: var(--font-heading, sans-serif);
-    color: #ffffff;
+    color: #c29f73;
     font-weight: 700;
     margin-bottom: 8px;
     line-height: 1.3;
@@ -198,7 +177,7 @@
 
 .reseller-feature-card p {
     font-size: 0.82rem;
-    color: #999999;
+    color: #ffffff;
     line-height: 1.55;
     margin: 0;
 }
@@ -261,7 +240,7 @@
     font-size: 1.7rem;
     font-family: 'Averia Serif Libre', var(--font-display, serif);
     font-weight: 800;
-    color: #f7f6f6;
+    color: #fdfdfd;
     letter-spacing: 2px;
     text-transform: uppercase;
     display: flex;
@@ -278,7 +257,7 @@
 
 .reseller-plan-tagline {
     font-size: 0.9rem;
-    color: #a0a0a0;
+    color: #8D8C6B;
     font-style: italic;
     margin-bottom: 20px;
 }
@@ -331,7 +310,7 @@
     align-items: center;
     gap: 10px;
     font-size: 0.92rem;
-    color: #d8d8d8;
+    color: #fdfcfc;
 }
 
 .reseller-plan-checklist li svg {
@@ -346,7 +325,7 @@
     width: 100%;
     padding: 14px 20px;
     background: transparent;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(228, 221, 221, 0.25);
     color: #ffffff;
     font-weight: 700;
     font-size: 0.95rem;
@@ -358,14 +337,14 @@
 }
 
 .reseller-btn-join:hover {
-    background: #d7a32a;
+    background: #8D8C6B;
     color: #090909;
-    border-color: #ffffff;
+    border-color: #8D8C6B;
     box-shadow: 0 4px 15px rgba(60, 57, 57, 0.2);
 }
 
 .reseller-plan-card.popular .reseller-btn-join {
-    background: var(--gold-primary, #6f6c65);
+    background:#8D8C6B;
     color: #020202;
     border-color: var(--gold-primary, #68655d);
 }
@@ -373,7 +352,7 @@
 .reseller-plan-card.popular .reseller-btn-join:hover {
     background: #ffffff;
     color: #0e0e0e;
-    border-color: var(--gold-light, #585820);
+    border-color: #8D8C6B;
     box-shadow: 0 6px 20px rgba(50, 50, 49, 0.4);
 }
 
@@ -477,7 +456,7 @@
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.15);
     color: #ffffff;
-    border-radius: 6px;
+    border-radius: 10px;
     font-size: 0.88rem;
     font-weight: 600;
     text-decoration: none;
@@ -485,9 +464,9 @@
 }
 
 .reseller-table-btn:hover {
-    background: var(--gold-primary, #c8a44e);
+    background: #8D8C6B;
     color: #0e0e0e;
-    border-color: var(--gold-primary, #c8a44e);
+    border-color: #8D8C6B;
 }
 
 .reseller-tech-section {
@@ -501,7 +480,7 @@
     border: 1px solid rgba(175, 175, 175, 0.353);
     border-radius: 20px;
     padding: 30px;
-    max-width: 900px;
+    max-width: 1110px;
     margin: 0 auto;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
@@ -518,9 +497,9 @@
 .reseller-tech-logos {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-evenly;
     flex-wrap: wrap;
-    gap: 36px;
+    gap: 19px;
 }
 
 .reseller-tech-item {
@@ -538,7 +517,7 @@
 }
 
 .reseller-tech-img {
-    height: 38px;
+    height: 36px;
     width: auto;
     object-fit: contain;
 }
@@ -558,17 +537,18 @@
 }
 
 .reseller-faq-list {
+    max-width: 900px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 15px;
 }
 
 .reseller-faq-item {
     background: rgba(16, 16, 16, 0.85);
     backdrop-filter: blur(8px);
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 20px;
+    border-radius: 10px;
     overflow: hidden;
     transition: border-color 0.25s ease, background 0.25s ease;
 }
@@ -603,12 +583,9 @@
 }
 
 .reseller-faq-question:hover {
-    color: var(--gold-light, #e8c86e);
-}
-
+    color: #8D8C6B;}
 .reseller-faq-item.open .reseller-faq-question {
-    color: var(--gold-light, #e8c86e);
-}
+    color: #8D8C6B;}
 
 .reseller-faq-chevron {
     width: 18px;
@@ -619,12 +596,12 @@
 }
 
 .reseller-faq-question:hover .reseller-faq-chevron {
-    color: var(--gold-light, #e8c86e);
+    color: #8D8C6B
 }
 
 .reseller-faq-item.open .reseller-faq-chevron {
     transform: rotate(180deg);
-    color: var(--gold-light, #e8c86e);
+    color: #8D8C6B;
 }
 
 .reseller-faq-answer {

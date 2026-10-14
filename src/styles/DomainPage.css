@@ -706,8 +706,7 @@
 }
 
 .domain-faq-section {
-    padding: var(--section-padding);
-    background: var(--bg-secondary);
+  padding: 40px 0 100px;
 }
 
 .domain-faq-main-title {
@@ -715,7 +714,7 @@
     font-size: 2.2rem;
     font-weight: 700;
     color: #fff;
-    margin-bottom: 40px;
+    margin-bottom: 35px;
     text-align: center;
 }
 
@@ -724,20 +723,20 @@
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 10px  ;
 }
 
 .domain-faq-item {
     border: 1px solid var(--border-subtle);
-    border-radius: 20px;
-    margin-bottom: 10px;
+    border-radius: 10px;
     overflow: hidden;
     transition: border-color var(--transition-fast);
-    background: #111;
+    background:var(--bg-card);
 }
 
 .domain-faq-item.open {
-    border-color: var(--border-gold);
+   border-color: var(--border-gold);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
 }
 
 .domain-faq-question {
@@ -745,7 +744,7 @@
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 16px;
+    gap: 14px;
     padding: 16px 20px;
     background: transparent;
     border: none;
@@ -755,23 +754,23 @@
     font-weight: 500;
     cursor: pointer;
     text-align: left;
-    transition: all var(--transition-fast);
+    transition: 0.2s ease;
 }
 
 .domain-faq-question:hover {
-    color: #c8a44e;
-}
+    color: #8D8C6B}
 
 .domain-faq-arrow {
     width: 18px;
     height: 18px;
-    transition: transform var(--transition-fast);
-    color: #666;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.2s ease;
+    color: #8D8C6B;
+    flex-shrink: 0;
 }
 
 .domain-faq-item.open .domain-faq-arrow {
     transform: rotate(180deg);
-    color: var(--gold-primary);
+    color: #8D8C6B;
 }
 
 .domain-faq-answer {
@@ -786,11 +785,10 @@
 
 .domain-faq-answer-inner {
     overflow: hidden;
-    padding: 0 10px;
-    font-size: 0.9rem;
+    padding: 0 20px;
+    font-size: 0.93rem;
     color: var(--text-secondary);
-    line-height: 1.5;
-    transition: padding 1s ease;
+    line-height: 1.7;
 }
 
 .domain-faq-item.open .domain-faq-answer-inner {
