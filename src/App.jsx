@@ -6,6 +6,7 @@ import ResellerHosting from '@/pages/ResellerHosting';
 import Support from '@/pages/Support';
 import Login from '@/pages/Auth/Login';
 import Register from '@/pages/Auth/Register';
+import TermsOfService from '@/components/TermsOfService/TermsContent';
 
 export default function App() {
   return (
@@ -17,7 +18,8 @@ export default function App() {
       <Route path="/support" element={<Support />} />
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
-      {/* Fallback route */}
+      <Route path="/terms" element={<TermsOfService />} />
+      <Route path="/terms-of-service" element={<TermsOfService />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
