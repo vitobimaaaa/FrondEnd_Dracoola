@@ -776,7 +776,7 @@
 .domain-faq-answer {
     display: grid;
     grid-template-rows: 0fr;
-    transition: grid-template-rows 1s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: grid-template-rows 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .domain-faq-item.open .domain-faq-answer {
@@ -789,6 +789,7 @@
     font-size: 0.93rem;
     color: var(--text-secondary);
     line-height: 1.7;
+    transition: padding 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .domain-faq-item.open .domain-faq-answer-inner {
@@ -797,161 +798,92 @@
 
 @media (max-width: 768px) {
     .domain-hero-title {
-        font-size: 2.2rem;
-    }
-
+        font-size: 2.2rem;}
     .promo-card-v2 {
-        padding: 24px 16px;
-    }
-
+        padding: 24px 16px;}
     .promo-card-inner {
         flex-direction: column;
         gap: 20px;
-        text-align: center;
-    }
-
+        text-align: center;}
     .promo-image-wrapper {
-        justify-content: center;
-    }
-
+        justify-content: center;}
     .promo-image-v2 {
-        max-width: 220px;
-    }
-
+        max-width: 220px;}
     .promo-content-wrapper {
         align-items: center;
-        width: 100%;
-    }
-
+        width: 100%;}
     .promo-price-box {
         width: 100%;
-        padding: 20px;
-    }
-
+        padding: 20px;}
     .promo-price-v2 {
-        font-size: 2.5rem;
-    }
-
+        font-size: 2.5rem;}
     .promo-bg-text {
         font-size: 2.8rem;
-        letter-spacing: 4px;
-    }
-
+        letter-spacing: 4px;}
     .promo-footer-note {
-        text-align: center;
-    }
-
+        text-align: center;}
     .promo-btn-v2 {
         width: 100%;
-        text-align: center;
-    }
-
+        text-align: center;}
     .pricing-table.new-style {
-        font-size: 0.85rem;
-    }
-
+        font-size: 0.85rem;}
     .pricing-table.new-style th,
     .pricing-table.new-style td {
-        padding: 10px 12px;
-    }
-
+        padding: 10px 12px;}
     .pricing-table.new-style th:nth-child(2),
     .pricing-table.new-style td:nth-child(2) {
-        padding-left: 8%;
-    }
-
+        padding-left: 8%;}
     .pricing-table.new-style th:nth-child(3),
     .pricing-table.new-style td:nth-child(3) {
-        padding-right: 12px;
-    }
-
+        padding-right: 12px;}
     .pricing-title {
-        font-size: 1.6rem;
-    }
-
+        font-size: 1.6rem;}
     .pricing-header {
         flex-wrap: wrap;
-        gap: 12px;
-    }
-
+        gap: 12px;}
     .why-banner-box {
-        flex-direction: column;
-    }
-
+        flex-direction: column;}
     .why-banner-left {
         flex: none;
         border-right: none;
         border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        padding: 24px;
-    }
-
+        padding: 24px;}
     .why-globe-icon {
-        max-width: 120px;
-    }
-
+        max-width: 120px;}
     .why-banner-right {
-        padding: 24px 20px;
-    }
-
+        padding: 24px 20px;}
     .why-banner-title {
         font-size: 1.6rem;
-        margin-bottom: 20px;
-    }
-
+        margin-bottom: 20px;}
     .why-banner-content {
         flex-direction: column;
-        gap: 24px;
-    }
-
+        gap: 24px;}
     .why-banner-action {
-        width: 100%;
-    }
-
+        width: 100%;}
     .register-now-btn {
         width: 100%;
-        justify-content: center;
-    }
-
+        justify-content: center;}
     .premium-features-grid {
-        grid-template-columns: 1fr;
-    }
-
+        grid-template-columns: 1fr;}
     .premium-feature-card {
-        height: auto;
-    }
-
+        height: auto;}
     .feature-image-wrapper {
-        flex: 0 0 38%;
-    }
-
+        flex: 0 0 38%;}
     .premium-wrapper-box {
-        padding: 20px 16px;
-    }
-
+        padding: 20px 16px;}
     .premium-header-new h2 {
-        font-size: 1.6rem;
-    }
-
+        font-size: 1.6rem;}
     .guide-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr;}
     }
-}
-
 @media (max-width: 480px) {
     .domain-hero-title {
         font-size: 1.8rem;
-        letter-spacing: 1px;
-    }
-
+        letter-spacing: 1px;}
     .why-banner-title {
-        font-size: 1.4rem;
-    }
-
+        font-size: 1.4rem;}
     .premium-header-new h2 {
-        font-size: 1.4rem;
-    }
-
+        font-size: 1.4rem;}
     .promo-price-v2 {
-        font-size: 2rem;
-    }
+        font-size: 2rem;}
 }

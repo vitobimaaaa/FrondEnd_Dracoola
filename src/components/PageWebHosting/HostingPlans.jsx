@@ -127,7 +127,7 @@ export default function HostingPlans() {
                 <div className="hosting-list">
                     <PlanRow
                         name="DAWN"
-                        desc="The right start for a new website"
+                        desc="Awal yang Tepat untuk Website Baru "
                         features={[
                             '500 MB SSD NVMe',
                             'Free SSL',
@@ -142,7 +142,7 @@ export default function HostingPlans() {
                     />
                     <PlanRow
                         name="DUSK"
-                        desc="A Reliable Choice for Business Websites"
+                        desc="Pilihan Andal untuk Website Bisnis "
                         features={[
                             '750 MB SSD NVMe',
                             'Free SSL',
@@ -157,7 +157,7 @@ export default function HostingPlans() {
                     />
                     <PlanRow
                         name="NIGHT"
-                        desc="Ready to Handle Larger Traffic"
+                        desc="Siap Menangani Trafik yang Lebih Besar"
                         features={[
                             '1.5 GB SSD NVMe',
                             'Free SSL',
@@ -172,7 +172,7 @@ export default function HostingPlans() {
                     />
                     <PlanRow
                         name="MIDNIGHT"
-                        desc="Maximum Performance for Professional Websites"
+                        desc="Performa Maksimal untuk Website Profesional"
                         features={[
                             '3 GB SSD NVMe',
                             'Free SSL',

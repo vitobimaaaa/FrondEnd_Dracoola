@@ -200,7 +200,7 @@
 }
 
 .plan-name-gold {
-    color: var(--gold-primary);
+    color: #c29f73;
     font-family: var(--font-heading);
     font-size: 1.6rem;
     margin-bottom: 5px;
@@ -225,13 +225,13 @@
     align-items: center;
     gap: 10px;
     font-size: 0.9rem;
-    color: var(--text-primary);
+    color: #ffffff;
 }
 
 .feat-item .check {
     width: 16px;
     height: 16px;
-    color: var(--gold-primary);
+    color: #c29f73;
 }
 
 .plan-row-price-action {
@@ -246,7 +246,7 @@
 
 .price-label {
     font-size: 0.85rem;
-    color: var(--gold-light);
+    color: #c29f73;
     align-self: flex-start;
 }
 
@@ -254,24 +254,24 @@
     font-size: 2.2rem;
     font-family: var(--font-heading);
     font-weight: 700;
-    color: var(--gold-primary);
+    color: #c29f73;
     margin: 5px 0 20px;
 }
 
 .price-value .currency {
     font-size: 1.2rem;
     font-weight: 500;
-    color: var(--gold-light);
+    color: #c29f73;
 }
 
 .price-value .period {
     font-size: 1rem;
     font-weight: 400;
-    color: var(--gold-light);
+    color: #c29f73;
 }
 
 .btn-buy-gold {
-    background: var(--gold-light);
+    background: #c29f73;
     color: #000;
     font-weight: 700;
     padding: 12px 24px;
@@ -284,8 +284,8 @@
 }
 
 .btn-buy-gold:hover {
-    background: #fff;
-    color: #000;
+    background: #8D8C6B;
+    color: #0b0a0a;
 }
 
 .price-sub {
@@ -370,8 +370,7 @@
     flex-shrink: 0;
 }
 
-.hosting-faq-question:hover 
-.hosting-faq-arrow {
+.hosting-faq-question:hover .hosting-faq-arrow {
     color: #8D8C6B;
 }
 
@@ -383,7 +382,7 @@
 .hosting-faq-answer {
     display: grid;
     grid-template-rows: 0fr;
-    transition: grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: grid-template-rows 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .hosting-faq-item.open .hosting-faq-answer {
