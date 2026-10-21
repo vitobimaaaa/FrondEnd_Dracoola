@@ -12,9 +12,11 @@ export default function HeroSection() {
                         <span className="highlight">Kekuatan Dracoola</span>
                     </h1>
                     <p className="hero-description">
-                        Registrasi domain, web hosting berperforma tinggi, dan server Indonesia
-                        maupun USA yang dirancang untuk memberikan kecepatan maksimal, keamanan
-                        optimal dan uptime yang dapat diandalkan.
+                        Registrasi domain, web hosting berperforma 
+                        tinggi, 
+                        dan server terbaik yang dirancang
+                        untuk memberikan kecepatan maksimal, keamanan
+                        optimal.    
                     </p>
                     <div className="hero-buttons">
                         <Link to="/domain" className="btn btn-primary btn-lg">

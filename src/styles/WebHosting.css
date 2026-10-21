@@ -265,28 +265,40 @@
 }
 
 .price-value .period {
-    font-size: 1rem;
+    font-size: 1.3rem;
     font-weight: 400;
     color: #c29f73;
 }
 
+.select-package-label {
+    color: #c29f73;
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    width :100%;
+    margin-bottom: 10px;
+}
 .btn-buy-gold {
     background: #c29f73;
     color: #000;
     font-weight: 700;
-    padding: 12px 24px;
-    border-radius: 6px;
+    padding: 12px;
+    border-radius: 9px;
     text-align: center;
     width: 100%;
     transition: all var(--transition-fast);
     font-size: 1rem;
     display: inline-block;
 }
+.btn-buy-gold + .btn-buy-gold {
+    margin-top: 10px;
+}
 
 .btn-buy-gold:hover {
     background: #8D8C6B;
     color: #0b0a0a;
 }
+
 
 .price-sub {
     font-size: 0.75rem;
@@ -404,21 +416,17 @@
     .hosting-features-horizontal {
         flex-wrap: wrap;
     }
-
     .hosting-feature-item-horiz {
         min-width: 45%;
         margin-bottom: 20px;
     }
-
     .hero-title-new {
         font-size: 3rem;
     }
-
     .plan-row-card {
         flex-direction: column;
         text-align: center;
     }
-
     .plan-row-price-action {
         border-left: none;
         border-top: 1px solid var(--border-subtle);
@@ -427,29 +435,23 @@
         align-items: center;
         width: 100%;
     }
-
     .plan-row-features {
         text-align: left;
     }
 }
-
 @media (max-width: 768px) {
     .hosting-feature-item-horiz {
         min-width: 100%;
     }
-
     .hero-title-new {
         font-size: 2.5rem;
     }
-
     .hosting-hero-bg {
         opacity: 0.3;
     }
-
     .hosting-hero-bg::before {
         background: rgba(4, 4, 4, 0.7);
     }
-
     .plan-row-features {
         grid-template-columns: 1fr;
     }

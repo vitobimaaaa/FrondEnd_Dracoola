@@ -484,19 +484,19 @@
 }
 
 .premium-section {
-    padding: var(--section-padding);
+    padding: 45px;
 }
 
 .premium-wrapper-box {
     background: #0d0d0d;
     border: 1px solid rgba(255, 255, 255, 0.05);
     border-radius: 16px;
-    padding: 30px;
+    padding: 45px;
 }
 
 .premium-header-new {
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 43px;
 }
 
 .premium-header-new h2 {

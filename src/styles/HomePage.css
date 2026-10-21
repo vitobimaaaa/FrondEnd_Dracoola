@@ -1,5 +1,5 @@
-.btn {
-    display: inline-flex;
+.btn 
+{   display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
@@ -12,8 +12,7 @@
     cursor: pointer;
     transition: all var(--transition-normal);
     text-decoration: none;
-    white-space: nowrap;
-}
+    white-space: nowrap; }
 
 .btn-primary {
     background: #C29F73;
@@ -93,21 +92,18 @@
     font-size: 3.5rem;
     font-weight: 500;
     color: #ffffff;
-    line-height: 1.1;
+    line-height: 1.01;
     letter-spacing: 1px;
     margin-bottom: 28px;
 }
-
 .hero-title .highlight {
-    color: #C29F73;
-}
+    color: #C29F73;}
 
 .hero-description {
-    font-size: 1.05rem;
-    color: var(--text-secondary);
-    line-height: 1.7;
-    margin-bottom: 32px;
-    animation: fadeInUp 0.6s ease 0.2s both;
+    font-size: 1.25rem;
+    color: #ffffff;
+    line-height: 1.25;
+    margin-bottom: 30px;
 }
 
 .hero-buttons {
@@ -304,51 +300,57 @@
 
 .plans-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 .plan-card {
     background: #111;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 2.5px solid #494848;
+    text-align: center;
     border-radius: 12px;
     padding: 24px 20px;
     position: relative;
     overflow: hidden;
-    transition: all var(--transition-normal);
 }
 
 .plan-card.featured {
-    border: 1px solid rgba(200, 164, 78, 0.5);
+    border: 2px solid rgba(200, 164, 78, 0.5);
     box-shadow: 0 0 15px rgba(200, 164, 78, 0.1);
 }
 
 .plan-name {
     font-family: var(--font-body);
-    font-size: 1.3rem;
+    font-size: 1.6rem;
+    text-align: center;
     font-weight: 800;
     font-style: italic;
     color: #fff;
-    margin-bottom: 4px;
+    margin-bottom: 1px;
 }
 
 .plan-tagline {
     font-size: 0.8rem;
-    color: #bfa674;
+    color: #8D8C6B;
     font-weight: 600;
-    margin-bottom: 6px;
+    justify-content: center;
+    margin-bottom: 2px;
 }
 
 .plan-desc {
-    font-size: 0.7rem;
+    font-size: 0.8rem;
+    text-align: center;
     color: #777;
-    line-height: 1.4;
+    line-height: 1.5;
 }
 
 .plan-divider {
-    height: 1px;
-    background: rgba(255, 255, 255, 0.05);
-    margin: 16px 0;
+    height: 2.5px;
+    background: #8D8C6B;
+    margin: 15px 2px;
 }
 
 .plan-features {

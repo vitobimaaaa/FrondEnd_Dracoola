@@ -21,9 +21,9 @@ export default function Domain({ domains = domainPricing, faqs = domainFAQs }) {
             <DomainHero />
             <div className="main-content-bg">
                 <DomainPromo />
+                <PremiumFeatures />
                 <DomainPricing domains={domains} />
                 <WhyDracoola />
-                <PremiumFeatures />
                 <DomainProtection />
                 <DomainGuide />
                 <DomainFAQ faqs={faqs} />

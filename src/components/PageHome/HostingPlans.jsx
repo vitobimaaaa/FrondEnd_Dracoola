@@ -3,65 +3,37 @@ import { Link } from 'react-router-dom';
 export default function HostingPlans({ plans }) {
     const defaultPlans = [
         {
-            name: 'DAWN-id',
+            name: 'Web Hosting',
             tagline: 'Untuk Memulai Website Pertama Anda',
             desc: 'Pilihan ideal bagi personal, blog, portofolio, maupun UMKM yang ingin memiliki website cepat, aman, dan mudah dikelola.',
             features: [
-                '500 MB Web Space',
+                '750 MB Web Space',
                 'Unmetered Bandwidth',
-                '1 Addon Domain',
-                'Total 2 Domain',
+                '1 - 25 Addon Domain',
+                'Total 2 - 26 Domain',
                 'Unlimited Email & FTP',
                 'cPanel + LiteSpeed + SSL Gratis',
-            ],
-            featured: false,
+                'Backup Harian & Mingguan',
+                '24/7 Emergency Support'],
+
         },
         {
-            name: 'DUSK-id',
+            name: 'Reseller Hosting',
             tagline: 'Untuk Website Bisnis yang Berkembang',
             desc: 'Resource lebih besar untuk website dengan trafik yang mulai meningkat.',
             features: [
-                '750 MB Web Space',
+                '3 - 12 GB Web Space',
                 'Unmetered Bandwidth',
-                '4 Addon Domain',
-                'Total 5 Domain',
-                'Unlimited Email & FTP',
-                'cPanel + LiteSpeed + SSL Gratis',
+                '20 - 80 Hosting Account',
+                'Unlimited Addon + Park Domain',
+                'WHM + cPanel',
+                'LiteSpeed + Free SSL',
+                'Backup Harian & Mingguan',
+                '24/7 Emergency Support'
             ],
-            featured: false,
-        },
-        {
-            name: 'NIGHT-id',
-            tagline: 'Untuk Website Profesional',
-            desc: 'Performa tinggi untuk website perusahaan, toko online, dan project profesional.',
-            features: [
-                '1.5 GB Web Space',
-                'Unmetered Bandwidth',
-                '10 Addon Domain',
-                'Total 11 Domain',
-                'Unlimited Email & FTP',
-                'cPanel + LiteSpeed + SSL Gratis',
-            ],
-            featured: false,
-        },
-        {
-            name: 'MIDNIGHT-id',
-            tagline: 'Untuk Website Skala Besar',
-            desc: 'Kapasitas maksimal untuk bisnis yang membutuhkan resource lebih besar.',
-            features: [
-                '3 GB Web Space',
-                'Unmetered Bandwidth',
-                '25 Addon Domain',
-                'Total 26 Domain',
-                'Unlimited Email & FTP',
-                'cPanel + LiteSpeed + SSL Gratis',
-            ],
-            featured: false,
-        },
-    ];
+        }, ];
 
     const displayPlans = plans || defaultPlans;
-
     return (
         <section className="hosting-section">
             <div className="container">
@@ -118,5 +90,4 @@ export default function HostingPlans({ plans }) {
                 </div>
             </div>
         </section>
-    );
-}
+    );}

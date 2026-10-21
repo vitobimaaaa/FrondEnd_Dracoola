@@ -44,8 +44,13 @@ function PlanRow({ name, desc, features, price }) {
                     {price}
                     <span className="period"> /month</span>
                 </div>
+                <div className="select-package-label"> Select a Package</div>
                 <Link to="#" className="btn-buy-gold">
-                    Select a package &rarr;
+                    USA Server
+                </Link>
+
+                <Link to="#" className="btn-buy-gold">
+                    Indonesia Server
                 </Link>
                 <div className="price-sub">*terms and Conditions apply</div>
             </div>
@@ -56,136 +61,68 @@ function PlanRow({ name, desc, features, price }) {
 export default function HostingPlans() {
     return (
         <section className="hosting-list-section">
-            <div className="container">
-                <h2 className="section-title center">Server USA</h2>
-
-                <div className="hosting-list">
-                    <PlanRow
-                        name="DAWN"
-                        desc="The right start for a new website"
-                        features={[
-                            '500 MB SSD NVMe',
-                            'Free SSL',
-                            '1 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'cPanel',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="13.500"
-                    />
-                    <PlanRow
-                        name="DUSK"
-                        desc="A Reliable Choice for Business Websites"
-                        features={[
-                            '750 MB SSD NVMe',
-                            'Free SSL',
-                            '4 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'cPanel',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="20.000"
-                    />
-                    <PlanRow
-                        name="NIGHT"
-                        desc="Ready to Handle Larger Traffic"
-                        features={[
-                            '1.5 GB SSD NVMe',
-                            'Free SSL',
-                            '10 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'cPanel',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="40.000"
-                    />
-                    <PlanRow
-                        name="MIDNIGHT"
-                        desc="Maximum Performance for Professional Websites"
-                        features={[
-                            '3 GB SSD NVMe',
-                            'Free SSL',
-                            '25 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'Prioritas Support',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="80.000"
-                    />
-                </div>
-
-                <h2 className="section-title center server-section-title">Server Indonesia</h2>
-
-                <div className="hosting-list">
-                    <PlanRow
-                        name="DAWN"
-                        desc="Awal yang Tepat untuk Website Baru "
-                        features={[
-                            '500 MB SSD NVMe',
-                            'Free SSL',
-                            '1 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'cPanel',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="13.500"
-                    />
-                    <PlanRow
-                        name="DUSK"
-                        desc="Pilihan Andal untuk Website Bisnis "
-                        features={[
-                            '750 MB SSD NVMe',
-                            'Free SSL',
-                            '4 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'cPanel',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="20.000"
-                    />
-                    <PlanRow
-                        name="NIGHT"
-                        desc="Siap Menangani Trafik yang Lebih Besar"
-                        features={[
-                            '1.5 GB SSD NVMe',
-                            'Free SSL',
-                            '10 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'cPanel',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="40.000"
-                    />
-                    <PlanRow
-                        name="MIDNIGHT"
-                        desc="Performa Maksimal untuk Website Profesional"
-                        features={[
-                            '3 GB SSD NVMe',
-                            'Free SSL',
-                            '25 Website',
-                            'LiteSpeed Web Server',
-                            'Unlimited Bandwidth',
-                            'Prioritas Support',
-                            'Unlimited Email',
-                            'Daily Backup',
-                        ]}
-                        price="80.000"
-                    />
-                </div>
+            <h2 className="section-title center">Server USA</h2>
+            <div className="hosting-list">
+                <PlanRow
+                    name="DAWN"
+                    desc="The right start for a new website"
+                    features={[
+                        '500 MB SSD NVMe',
+                        'Free SSL',
+                        '1 Website',
+                        'LiteSpeed Web Server',
+                        'Unlimited Bandwidth',
+                        'cPanel',
+                        'Unlimited Email',
+                        'Daily Backup',
+                    ]}
+                    price="13.500"
+                />
+                <PlanRow
+                    name="DUSK"
+                    desc="A Reliable Choice for Business Websites"
+                    features={[
+                        '750 MB SSD NVMe',
+                        'Free SSL',
+                        '4 Website',
+                        'LiteSpeed Web Server',
+                        'Unlimited Bandwidth',
+                        'cPanel',
+                        'Unlimited Email',
+                        'Daily Backup',
+                    ]}
+                    price="20.000"
+                />
+                <PlanRow
+                    name="NIGHT"
+                    desc="Ready to Handle Larger Traffic"
+                    features={[
+                        '1.5 GB SSD NVMe',
+                        'Free SSL',
+                        '10 Website',
+                        'LiteSpeed Web Server',
+                        'Unlimited Bandwidth',
+                        'cPanel',
+                        'Unlimited Email',
+                        'Daily Backup',
+                    ]}
+                    price="40.000"
+                />
+                <PlanRow
+                    name="MIDNIGHT"
+                    desc="Maximum Performance for Professional Websites"
+                    features={[
+                        '3 GB SSD NVMe',
+                        'Free SSL',
+                        '25 Website',
+                        'LiteSpeed Web Server',
+                        'Unlimited Bandwidth',
+                        'Prioritas Support',
+                        'Unlimited Email',
+                        'Daily Backup',
+                    ]}
+                    price="80.000"
+                />
             </div>
         </section>
     );
