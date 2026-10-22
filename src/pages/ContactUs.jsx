@@ -3,6 +3,7 @@ import MainLayout from '@/layouts/MainLayout';
 import ContactHero from '@/components/ContactUs/ContactHero';
 import ContactInfo from '@/components/ContactUs/ContactInfo';
 import ContactMap from '@/components/ContactUs/ContactMap';
+import '@/styles/ContactUs.css';
 
 export default function ContactUs() {
     useEffect(() => {
