@@ -12,4 +12,5 @@ export default function ContactHero() {
                     dengan cepat dan tepat
                 </p>
             </div>
-        </section>)}
+        </section>)
+}

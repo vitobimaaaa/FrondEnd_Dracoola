@@ -20,10 +20,8 @@ export default function Login() {
     setProcessing(true);
     setError('');
 
-    // Simulasi login / API call
     setTimeout(() => {
       setProcessing(false);
-      // Di sini nanti bisa dihubungkan ke API Laravel: axios.post('http://localhost:8000/api/login', { email, password })
       navigate('/');
     }, 600);
   }
@@ -57,7 +55,7 @@ export default function Login() {
         </div>
 
         <div className="form-side">
-          <h1>Sign in</h1>
+          <h1>Sign In</h1>
           <p className="lead">Masukkan email dan kata sandi Anda.</p>
 
           {error && <div className="status-message">{error}</div>}
@@ -130,7 +128,7 @@ export default function Login() {
             </div>
 
             <button type="submit" className="submit" disabled={processing}>
-              {processing ? 'Memproses…' : 'Log in'}
+              {processing ? 'Memproses…' : 'Masuk'}
             </button>
           </form>
 
