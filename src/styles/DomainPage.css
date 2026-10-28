@@ -21,13 +21,11 @@
     background-repeat: no-repeat, no-repeat;
     opacity: 0.7;
     z-index: 1;
-    -webkit-mask-image: linear-gradient(
-        90deg,
-        black 0%,
-        transparent 35%,
-        transparent 65%,
-        black 100%
-    );
+    -webkit-mask-image: linear-gradient(90deg,
+            black 0%,
+            transparent 35%,
+            transparent 65%,
+            black 100%);
     mask-image: linear-gradient(90deg, black 0%, transparent 35%, transparent 65%, black 100%);
 }
 
@@ -706,7 +704,7 @@
 }
 
 .domain-faq-section {
-  padding: 40px 0 100px;
+    padding: 40px 0 100px;
 }
 
 .domain-faq-main-title {
@@ -723,7 +721,7 @@
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 10px  ;
+    gap: 10px;
 }
 
 .domain-faq-item {
@@ -731,11 +729,11 @@
     border-radius: 10px;
     overflow: hidden;
     transition: border-color var(--transition-fast);
-    background:var(--bg-card);
+    background: var(--bg-card);
 }
 
 .domain-faq-item.open {
-   border-color: var(--border-gold);
+    border-color: var(--border-gold);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
 }
 
@@ -758,7 +756,8 @@
 }
 
 .domain-faq-question:hover {
-    color: #8D8C6B}
+    color: #8D8C6B
+}
 
 .domain-faq-arrow {
     width: 18px;
@@ -798,92 +797,191 @@
 
 @media (max-width: 768px) {
     .domain-hero-title {
-        font-size: 2.2rem;}
+        font-size: 2.2rem;
+    }
+    .popular-extensions-list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        align-items: center;
+        width: 100%;
+        margin-top: 8px;
+    }
+    .popular-ext-label {
+        grid-column: 1 / -1;
+        width: 100%;
+        display: block;
+        margin-bottom: 4px;
+        font-size: 0.85rem;
+        color: #8f8c8c;
+        text-align: left;
+    }
+    .popular-ext-tag {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 8px 4px;
+        border-radius: 6px;
+        font-size: 0.82rem;
+        font-weight: 500;
+        background: #3b1c1c;
+        color: #d2d264;
+        width: 100%;
+        box-sizing: border-box;
+    }
     .promo-card-v2 {
-        padding: 24px 16px;}
+        padding: 24px 16px;
+    }
     .promo-card-inner {
         flex-direction: column;
         gap: 20px;
-        text-align: center;}
+        text-align: center;
+    }
     .promo-image-wrapper {
-        justify-content: center;}
+        justify-content: center;
+    }
     .promo-image-v2 {
-        max-width: 220px;}
+        max-width: 220px;
+    }
     .promo-content-wrapper {
         align-items: center;
-        width: 100%;}
+        width: 100%;
+    }
     .promo-price-box {
         width: 100%;
-        padding: 20px;}
+        padding: 20px;
+    }
     .promo-price-v2 {
-        font-size: 2.5rem;}
+        font-size: 2.5rem;
+    }
     .promo-bg-text {
         font-size: 2.8rem;
-        letter-spacing: 4px;}
+        letter-spacing: 4px;
+    }
     .promo-footer-note {
-        text-align: center;}
+        text-align: center;
+    }
     .promo-btn-v2 {
         width: 100%;
-        text-align: center;}
+        text-align: center;
+    }
     .pricing-table.new-style {
-        font-size: 0.85rem;}
+        font-size: 0.85rem;
+    }
     .pricing-table.new-style th,
     .pricing-table.new-style td {
-        padding: 10px 12px;}
+        padding: 10px 12px;
+    }
     .pricing-table.new-style th:nth-child(2),
     .pricing-table.new-style td:nth-child(2) {
-        padding-left: 8%;}
+        padding-left: 8%;
+    }
     .pricing-table.new-style th:nth-child(3),
     .pricing-table.new-style td:nth-child(3) {
-        padding-right: 12px;}
+        padding-right: 12px;
+    }
     .pricing-title {
-        font-size: 1.6rem;}
+        font-size: 1.6rem;
+    }
     .pricing-header {
         flex-wrap: wrap;
-        gap: 12px;}
+        gap: 12px;
+    }
     .why-banner-box {
-        flex-direction: column;}
+        flex-direction: column;
+    }
     .why-banner-left {
         flex: none;
         border-right: none;
         border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        padding: 24px;}
+        padding: 24px;
+    }
     .why-globe-icon {
-        max-width: 120px;}
+        max-width: 120px;
+    }
     .why-banner-right {
-        padding: 24px 20px;}
+        padding: 24px 20px;
+    }
     .why-banner-title {
         font-size: 1.6rem;
-        margin-bottom: 20px;}
+        margin-bottom: 20px;
+    }
     .why-banner-content {
         flex-direction: column;
-        gap: 24px;}
+        gap: 24px;
+    }
     .why-banner-action {
-        width: 100%;}
+        width: 100%;
+    }
     .register-now-btn {
         width: 100%;
-        justify-content: center;}
-    .premium-features-grid {
-        grid-template-columns: 1fr;}
-    .premium-feature-card {
-        height: auto;}
-    .feature-image-wrapper {
-        flex: 0 0 38%;}
-    .premium-wrapper-box {
-        padding: 20px 16px;}
-    .premium-header-new h2 {
-        font-size: 1.6rem;}
-    .guide-grid {
-        grid-template-columns: 1fr;}
+        justify-content: center;
     }
+    .premium-features-grid {
+        grid-template-columns: 1fr;
+    }
+    .premium-feature-card {
+        height: auto;
+        flex-direction: column;
+    }
+    .feature-image-wrapper {
+        flex: 0 0 auto;
+        width: 100%;
+        height: 180px;
+        padding: 12px 12px 0 12px;
+    }
+    .feature-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+    .feature-text-content {
+        padding: 16px;
+    }
+    .premium-wrapper-box {
+        padding: 20px 16px;
+    }
+    .premium-header-new h2 {
+        font-size: 1.6rem;
+    }
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 480px) {
     .domain-hero-title {
         font-size: 1.8rem;
-        letter-spacing: 1px;}
+        letter-spacing: 1px;
+    }
+    .popular-extensions-list {
+        gap: 6px;
+    }
+    .popular-ext-tag {
+        padding: 6px 2px;
+        font-size: 0.78rem;
+    }
     .why-banner-title {
-        font-size: 1.4rem;}
+        font-size: 1.4rem;
+    }
     .premium-header-new h2 {
-        font-size: 1.4rem;}
+        font-size: 1.4rem;
+    }
     .promo-price-v2 {
-        font-size: 2rem;}
+        font-size: 2rem;
+    }
+    .premium-feature-card {
+        flex-direction: column;
+    }
+    .feature-image-wrapper {
+        flex: 0 0 auto;
+        width: 100%;
+        height: 160px;
+        padding: 10px 10px 0 10px;
+    }
+    .feature-text-content {
+        padding: 14px;
+    }
 }

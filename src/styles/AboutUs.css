@@ -1,0 +1,418 @@
+.about-hero {
+    padding: 100px 0 50px;
+    text-align: left;
+    position: relative;
+}
+.about-hero-title {
+    font-family: 'Passion One', sans-serif;
+    font-size: 5.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 6px;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+}
+.about-hero-tagline {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.25rem;
+    color: var(--gold-primary);
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 0.3px;
+}
+.about-hero-desc {
+    font-family: var(--font-body);
+    font-size: 0.98rem;
+    color: var(--text-primary);
+    max-width: 640px;
+    line-height: 1.75;
+    margin-bottom: 14px;
+}
+
+.about-journey-section {
+    padding: 60px 0;
+}
+.about-journey-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    background: rgba(20, 20, 20, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--border-subtle);
+    border-radius: 20px;
+    padding: 44px 40px;
+    box-shadow: var(--shadow-card);
+    transition: border-color var(--transition-normal);
+}
+.about-journey-wrapper:hover {
+    border-color: var(--border-gold);
+}
+.about-journey-left {
+    display: flex;
+    flex-direction: column;
+    padding-right: 16px;
+    border-right: 1px solid var(--border-subtle);
+}
+.about-journey-title {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+.about-journey-subtitle {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1rem;
+    color: var(--gold-primary);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.about-journey-desc {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.75;
+    margin-bottom: 14px;
+}
+.about-journey-desc:last-child {
+    margin-bottom: 0;
+}
+.about-journey-right {
+    padding-left: 10px;
+}
+.about-timeline {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.about-timeline::before {
+    content: '';
+    position: absolute;
+    left: 18px;
+    top: 10px;
+    bottom: 10px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--gold-dark) 15%,
+        var(--gold-dark) 85%,
+        transparent
+    );
+}
+.about-timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 10px 0;
+    position: relative;
+}
+.about-timeline-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(200, 164, 78, 0.12);
+    border: 1.5px solid var(--border-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-primary);
+    flex-shrink: 0;
+    z-index: 1;
+    transition: background var(--transition-fast), box-shadow var(--transition-fast);
+}
+.about-timeline-item:hover .about-timeline-icon {
+    background: rgba(200, 164, 78, 0.22);
+    box-shadow: var(--shadow-gold);
+}
+.about-timeline-icon svg {
+    width: 16px;
+    height: 16px;
+}
+.about-timeline-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-top: 6px;
+}
+.about-timeline-year {
+    font-family: 'Passion One', sans-serif;
+    font-size: 1.15rem;
+    color: var(--gold-primary);
+    letter-spacing: 1px;
+    line-height: 1;
+}
+.about-timeline-text {
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+.about-timeline-text strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.about-visimisi-section {
+    padding: 60px 0;
+}
+.about-visimisi-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background: rgba(20, 20, 20, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--border-subtle);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: var(--shadow-card);
+    transition: border-color var(--transition-normal);
+}
+.about-visimisi-wrapper:hover {
+    border-color: var(--border-gold);
+}
+.about-visi-card,
+.about-misi-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.about-visi-card {
+    padding-right: 20px;
+    border-right: 1px solid var(--border-subtle);
+}
+.about-visimisi-icon-wrap {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: rgba(200, 164, 78, 0.1);
+    border: 1.5px solid var(--border-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-primary);
+    flex-shrink: 0;
+    transition: background var(--transition-normal), box-shadow var(--transition-normal);
+}
+.about-visi-card:hover .about-visimisi-icon-wrap,
+.about-misi-card:hover .about-visimisi-icon-wrap {
+    background: rgba(200, 164, 78, 0.2);
+    box-shadow: var(--shadow-gold);
+}
+.about-visimisi-icon-wrap svg {
+    width: 26px;
+    height: 26px;
+}
+.about-visimisi-text {
+    flex: 1;
+}
+.about-visimisi-label {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+.about-visimisi-desc {
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+.about-misi-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.about-misi-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+.about-misi-check {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: rgba(200, 164, 78, 0.12);
+    border: 1px solid var(--border-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-primary);
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+.about-misi-check svg {
+    width: 10px;
+    height: 10px;
+}
+
+.about-cta-section {
+    padding: 60px 0 80px;
+}
+.about-cta-wrapper {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 40px;
+    background: rgba(20, 20, 20, 0.75);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--border-subtle);
+    border-radius: 20px;
+    padding: 44px 48px;
+    box-shadow: var(--shadow-card);
+    transition: border-color var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+.about-cta-wrapper::before {
+    content: '';
+    position: absolute;
+    bottom: -60px;
+    left: -60px;
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, rgba(200, 164, 78, 0.07) 0%, transparent 70%);
+    pointer-events: none;
+}
+.about-cta-wrapper:hover {
+    border-color: var(--border-gold);
+}
+.about-cta-left {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.about-cta-title {
+    font-family: 'Passion One', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1.15;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+.about-cta-desc {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.75;
+    max-width: 520px;
+}
+.about-cta-box {
+    background: rgba(200, 164, 78, 0.07);
+    border: 1px solid var(--border-gold);
+    border-radius: 16px;
+    padding: 28px 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 220px;
+    text-align: center;
+    transition: background var(--transition-normal), box-shadow var(--transition-normal);
+}
+.about-cta-box:hover {
+    background: rgba(200, 164, 78, 0.12);
+    box-shadow: var(--shadow-gold);
+}
+.about-cta-box-title {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+.about-cta-box-desc {
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+.about-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--gold-primary);
+    color: #0a0a0a;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 11px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+    white-space: nowrap;
+}
+.about-cta-btn:hover {
+    background: var(--gold-light);
+    color: #0a0a0a;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(200, 164, 78, 0.35);
+}
+.about-cta-btn svg {
+    width: 16px;
+    height: 16px;
+    transition: transform var(--transition-fast);
+}
+.about-cta-btn:hover svg {
+    transform: translateX(3px);
+}
+
+@media (max-width: 1024px) {
+    .about-journey-wrapper { padding: 36px 28px; }
+    .about-cta-wrapper {
+        grid-template-columns: 1fr;
+        padding: 36px 28px;
+        text-align: center;
+    }
+    .about-cta-desc { max-width: 100%; }
+    .about-cta-box { width: 100%; }
+}
+@media (max-width: 768px) {
+    .about-hero-title { font-size: 3.5rem; }
+    .about-journey-wrapper {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 28px 22px;
+    }
+    .about-journey-left {
+        border-right: none;
+        border-bottom: 1px solid var(--border-subtle);
+        padding-right: 0;
+        padding-bottom: 28px;
+    }
+    .about-journey-right { padding-left: 0; }
+    .about-visimisi-wrapper {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 28px 22px;
+    }
+    .about-visi-card {
+        border-right: none;
+        border-bottom: 1px solid var(--border-subtle);
+        padding-right: 0;
+        padding-bottom: 24px;
+    }
+    .about-cta-title { font-size: 1.8rem; }
+}
+@media (max-width: 480px) {
+    .about-hero-title { font-size: 2.6rem; }
+    .about-hero { padding: 80px 0 36px; }
+    .about-journey-section,
+    .about-visimisi-section,
+    .about-cta-section { padding: 40px 0; }
+    .about-timeline::before { display: none; }
+    .about-visi-card,
+    .about-misi-card { flex-direction: column; gap: 14px; }
+    .about-cta-wrapper { padding: 28px 18px; }
+}
