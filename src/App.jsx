@@ -8,6 +8,7 @@ import Login from '@/pages/Auth/Login';
 import Register from '@/pages/Auth/Register';
 import TermsOfService from '@/components/TermsOfService/TermsContent';
 import ContactUs from '@/pages/ContactUs';
+import About from '@/pages/AboutUs';
 
 export default function App() {
   return (
@@ -22,6 +23,8 @@ export default function App() {
       <Route path="/terms" element={<TermsOfService />} />
       <Route path="/terms-of-service" element={<TermsOfService />} />
       <Route path="/contact" element={<ContactUs />} />
+      <Route path="/about" element={<About/>}/>
+      <Route path="/about-us" element={<About/>}/>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

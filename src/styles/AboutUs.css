@@ -1,38 +1,38 @@
 .about-hero {
-    padding: 100px 0 50px;
+    padding: 150px 0 50px;
     text-align: left;
     position: relative;
 }
 .about-hero-title {
     font-family: 'Passion One', sans-serif;
     font-size: 5.5rem;
-    font-weight: 900;
+    font-weight: 650;
     color: #ffffff;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
     line-height: 1;
     text-transform: uppercase;
-    letter-spacing: 2px;
+    letter-spacing: 1px;
     text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
 }
 .about-hero-tagline {
     font-family: 'Averia Serif Libre', serif;
     font-size: 1.25rem;
-    color: var(--gold-primary);
+    color: #8D8C6B;
     font-weight: 600;
     margin-bottom: 20px;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.2px;
 }
 .about-hero-desc {
     font-family: var(--font-body);
     font-size: 0.98rem;
-    color: var(--text-primary);
+    color: #ffffff;
     max-width: 640px;
-    line-height: 1.75;
+    line-height: 1.4;
     margin-bottom: 14px;
 }
 
 .about-journey-section {
-    padding: 60px 0;
+    padding: 20px 0;
 }
 .about-journey-wrapper {
     display: grid;
@@ -43,12 +43,9 @@
     -webkit-backdrop-filter: blur(14px);
     border: 1px solid var(--border-subtle);
     border-radius: 20px;
-    padding: 44px 40px;
+    padding: 44px 30px;
     box-shadow: var(--shadow-card);
     transition: border-color var(--transition-normal);
-}
-.about-journey-wrapper:hover {
-    border-color: var(--border-gold);
 }
 .about-journey-left {
     display: flex;
@@ -58,30 +55,30 @@
 }
 .about-journey-title {
     font-family: 'Averia Serif Libre', serif;
-    font-size: 1.8rem;
+    font-size: 2rem;
     font-weight: 700;
     color: #ffffff;
     margin-bottom: 4px;
 }
 .about-journey-subtitle {
     font-family: 'Averia Serif Libre', serif;
-    font-size: 1rem;
-    color: var(--gold-primary);
+    font-size: 1.5rem;
+    color: #8D8C6B;
     font-weight: 600;
     margin-bottom: 20px;
 }
 .about-journey-desc {
     font-family: var(--font-body);
-    font-size: 0.9rem;
-    color: var(--text-secondary);
-    line-height: 1.75;
-    margin-bottom: 14px;
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 1.70;
+    margin-bottom: 10px;
 }
 .about-journey-desc:last-child {
     margin-bottom: 0;
 }
 .about-journey-right {
-    padding-left: 10px;
+    padding-left: 1px;
 }
 .about-timeline {
     display: flex;
@@ -98,66 +95,61 @@
     background: linear-gradient(
         to bottom,
         transparent,
-        var(--gold-dark) 15%,
-        var(--gold-dark) 85%,
-        transparent
-    );
+        #8D8C6B 15%,
+        #8D8C6B 85%,
+        transparent );
 }
 .about-timeline-item {
     display: flex;
     align-items: flex-start;
-    gap: 14px;
-    padding: 10px 0;
+    gap: 9px;
+    padding: 1px 0;
     position: relative;
 }
 .about-timeline-icon {
-    width: 36px;
-    height: 36px;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
     background: rgba(200, 164, 78, 0.12);
     border: 1.5px solid var(--border-gold);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--gold-primary);
+    color: #8D8C6B;
     flex-shrink: 0;
     z-index: 1;
     transition: background var(--transition-fast), box-shadow var(--transition-fast);
 }
-.about-timeline-item:hover .about-timeline-icon {
-    background: rgba(200, 164, 78, 0.22);
-    box-shadow: var(--shadow-gold);
-}
 .about-timeline-icon svg {
-    width: 16px;
-    height: 16px;
+    width: 25px;
+    height: 250px;
 }
 .about-timeline-content {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    padding-top: 6px;
+    padding-top: 3px;
 }
 .about-timeline-year {
     font-family: 'Passion One', sans-serif;
-    font-size: 1.15rem;
-    color: var(--gold-primary);
+    font-size: 1.2rem;
+    color: #8D8C6B;
     letter-spacing: 1px;
     line-height: 1;
 }
 .about-timeline-text {
     font-family: var(--font-body);
-    font-size: 0.82rem;
-    color: var(--text-secondary);
+    font-size: 0.9rem;
+    color: #ffffff;
     line-height: 1.6;
 }
 .about-timeline-text strong {
-    color: var(--text-primary);
+    color: #8D8C6B;
     font-weight: 600;
 }
 
 .about-visimisi-section {
-    padding: 60px 0;
+    padding: 20px 0;
 }
 .about-visimisi-wrapper {
     display: grid;
@@ -172,9 +164,6 @@
     box-shadow: var(--shadow-card);
     transition: border-color var(--transition-normal);
 }
-.about-visimisi-wrapper:hover {
-    border-color: var(--border-gold);
-}
 .about-visi-card,
 .about-misi-card {
     display: flex;
@@ -186,68 +175,53 @@
     border-right: 1px solid var(--border-subtle);
 }
 .about-visimisi-icon-wrap {
-    width: 56px;
-    height: 56px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     background: rgba(200, 164, 78, 0.1);
-    border: 1.5px solid var(--border-gold);
+    border: 2px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--gold-primary);
     flex-shrink: 0;
-    transition: background var(--transition-normal), box-shadow var(--transition-normal);
-}
-.about-visi-card:hover .about-visimisi-icon-wrap,
-.about-misi-card:hover .about-visimisi-icon-wrap {
-    background: rgba(200, 164, 78, 0.2);
-    box-shadow: var(--shadow-gold);
-}
-.about-visimisi-icon-wrap svg {
-    width: 26px;
-    height: 26px;
-}
-.about-visimisi-text {
-    flex: 1;
 }
 .about-visimisi-label {
     font-family: 'Averia Serif Libre', serif;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: 700;
-    color: #ffffff;
-    margin-bottom: 12px;
+    color: #8D8C6B;
+    margin-bottom: 10px;
 }
 .about-visimisi-desc {
     font-family: var(--font-body);
-    font-size: 0.88rem;
-    color: var(--text-secondary);
-    line-height: 1.75;
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 2;
 }
 .about-misi-list {
     list-style: none;
     display: flex;
-    flex-direction: column;
-    gap: 10px;
+    flex-direction: column; 
 }
 .about-misi-item {
     display: flex;
     align-items: flex-start;
     gap: 10px;
     font-family: var(--font-body);
-    font-size: 0.86rem;
-    color: var(--text-secondary);
-    line-height: 1.6;
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 1.5;
 }
 .about-misi-check {
     width: 18px;
     height: 18px;
     border-radius: 50%;
     background: rgba(200, 164, 78, 0.12);
-    border: 1px solid var(--border-gold);
+    border: 1px #8D8C6B;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--gold-primary);
+    color: #8D8C6B;
     flex-shrink: 0;
     margin-top: 1px;
 }
@@ -257,7 +231,7 @@
 }
 
 .about-cta-section {
-    padding: 60px 0 80px;
+    padding: 20px 0 80px;
 }
 .about-cta-wrapper {
     display: grid;
@@ -285,18 +259,15 @@
     background: radial-gradient(circle, rgba(200, 164, 78, 0.07) 0%, transparent 70%);
     pointer-events: none;
 }
-.about-cta-wrapper:hover {
-    border-color: var(--border-gold);
-}
 .about-cta-left {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 .about-cta-title {
-    font-family: 'Passion One', sans-serif;
-    font-size: 2.4rem;
-    font-weight: 900;
+    font-family: 'Averia Serif Libre', sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
     color: #ffffff;
     line-height: 1.15;
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
@@ -327,41 +298,39 @@
 .about-cta-box-title {
     font-family: 'Averia Serif Libre', serif;
     font-size: 1.3rem;
-    font-weight: 700;
+    font-weight: 600;
     color: #ffffff;
 }
 .about-cta-box-desc {
     font-family: var(--font-body);
     font-size: 0.82rem;
-    color: var(--text-secondary);
-    line-height: 1.5;
-    margin-bottom: 4px;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 2px;
 }
 .about-cta-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
-    background: var(--gold-primary);
+    gap: 3px;
+    background: #C29F73;
     color: #0a0a0a;
     font-family: var(--font-body);
     font-size: 0.88rem;
     font-weight: 700;
     padding: 11px 20px;
     border-radius: 10px;
-    text-decoration: none;
     transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
     white-space: nowrap;
 }
 .about-cta-btn:hover {
-    background: var(--gold-light);
-    color: #0a0a0a;
+    background: #272626;
+    color: #C29F73;
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(200, 164, 78, 0.35);
 }
 .about-cta-btn svg {
-    width: 16px;
-    height: 16px;
+    width: 19px;
+    height: 19px;
     transition: transform var(--transition-fast);
 }
 .about-cta-btn:hover svg {
