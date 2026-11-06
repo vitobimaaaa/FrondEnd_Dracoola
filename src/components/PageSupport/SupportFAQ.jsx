@@ -7,30 +7,6 @@ export default function SupportFAQ() {
     };
     const faqs = [
         {
-            q: 'Apakah Dracoola menerima jasa pembuatan website?',
-            a: 'Ya. Dracoola menyediakan layanan pembuatan website untuk berbagai kebutuhan, seperti company profile, landing page, website bisnis, maupun kebutuhan lainnya. Kamu bisa berkonsultasi mengenai kebutuhan website agar solusi yang dibuat dapat disesuaikan dengan tujuan dan kebutuhan bisnis kamu.',
-        },
-        {
-            q: 'Berapa lama proses pembuatan website?',
-            a: 'Waktu pengerjaan website bergantung pada jenis website, jumlah halaman, fitur, serta tingkat kompleksitas yang dibutuhkan. Setelah kebutuhan website ditentukan, estimasi waktu pengerjaan akan disesuaikan dengan scope proyek.',
-        },
-        {
-            q: 'Apakah desain website bisa disesuaikan?',
-            a: 'Bisa. Desain website dapat disesuaikan dengan identitas brand, kebutuhan bisnis, dan preferensi visual kamu. Mulai dari warna, layout, tipografi, hingga elemen visual dapat disesuaikan agar website memiliki tampilan yang sesuai dengan karakter brand.',
-        },
-        {
-            q: 'Apakah website yang dibuat responsif?',
-            a: 'Ya. Website dirancang agar responsif dan dapat menyesuaikan tampilan dengan berbagai ukuran layar, termasuk desktop, tablet, dan smartphone. Dengan begitu, pengunjung tetap mendapatkan pengalaman yang nyaman saat mengakses website dari perangkat yang berbeda.',
-        },
-        {
-            q: 'Apakah saya bisa mengelola website sendiri setelah selesai?',
-            a: 'Bisa. Website dapat dilengkapi dengan sistem pengelolaan konten sesuai kebutuhan sehingga kamu dapat melakukan perubahan atau pembaruan pada bagian website tertentu. Tim juga dapat memberikan panduan penggunaan agar kamu lebih mudah mengelola website setelah proyek selesai.',
-        },
-        {
-            q: 'Apakah Dracoola menyediakan layanan maintenance website?',
-            a: 'Ya. Dracoola dapat menyediakan layanan maintenance website untuk membantu menjaga website tetap berjalan dengan baik. Maintenance dapat mencakup pembaruan, pengecekan, perbaikan masalah, serta penyesuaian tertentu sesuai kebutuhan dan paket layanan yang digunakan.',
-        },
-        {
             q: 'Apa saja lokasi server yang tersedia di Dracoola?',
             a: 'Lokasi server yang tersedia bergantung pada layanan dan paket yang kamu pilih. Pemilihan lokasi server dapat disesuaikan dengan target pengunjung website agar akses website dapat berjalan secara optimal. Catatan: Kalau Dracoola punya lokasi spesifik seperti Indonesia, Singapura, Amerika, Eropa, sebaiknya nama lokasinya disebutkan langsung di sini agar lebih informatif.',
         },
