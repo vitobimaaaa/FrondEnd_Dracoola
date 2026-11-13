@@ -10,7 +10,7 @@ import TermsOfService from '@/components/TermsOfService/TermsContent';
 import ContactUs from '@/pages/ContactUs';
 import About from '@/pages/AboutUs';
 import FAQ from '@/pages/FAQ';
-import Blog from '@pages/Blog';
+import Blog from '@/pages/Blog';
 
 export default function App() {
   return (

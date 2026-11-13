@@ -42,7 +42,7 @@ export default function Footer() {
                                 <Link to="/faq">FAQ</Link>
                             </li>
                             <li>
-                                <Link to="/news">Blog</Link>
+                                <Link to="/blog">Blog</Link>
                             </li>
                             <li>
                                 <Link to="/about">About</Link>

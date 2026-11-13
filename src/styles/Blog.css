@@ -1,0 +1,365 @@
+.blog-hero {
+    padding: 110px 0 50px;
+    text-align: center;
+    position: relative;
+}
+.blog-hero-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.blog-hero-title {
+    font-family: 'Passion One', serif;
+    font-size: 4.5rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.6);
+    margin-bottom: 12px;
+    line-height: 1.1;
+}
+.blog-hero-desc {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1rem;
+    color: #c8c5b5;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* Search Box */
+.blog-search-box {
+    position: relative;
+    max-width: 460px;
+    width: 100%;
+    margin: 0 auto 24px;
+}
+.blog-search-input {
+    width: 100%;
+    background: rgba(18, 18, 18, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 12px 46px 12px 18px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    backdrop-filter: blur(8px);
+}
+.blog-search-input:focus {
+    border-color: rgba(200, 164, 78, 0.6);
+    background: rgba(24, 24, 24, 0.95);
+    box-shadow: 0 0 12px rgba(200, 164, 78, 0.15);
+}
+.blog-search-input::placeholder {
+    color: #8d8c68;
+    font-size: 0.95rem;
+}
+.blog-search-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    color: #8d8c68;
+    pointer-events: none;
+}
+
+/* Filter Kategori */
+.blog-filter-wrap {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 4px;
+}
+.blog-filter-btn {
+    background: rgba(20, 20, 20, 0.6);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    color: #c8c5b5;
+    font-size: 0.82rem;
+    font-family: 'Inter', sans-serif;
+    padding: 6px 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.blog-filter-btn:hover {
+    background: rgba(194, 159, 115, 0.15);
+    border-color: #c29f73;
+    color: #c29f73;
+}
+.blog-filter-btn.aktif {
+    background: #c29f73;
+    border-color: #c29f73;
+    color: #000000;
+    font-weight: 700;
+}
+
+/* ---- Shared Container ---- */
+.blog-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ---- Artikel Populer ---- */
+.blog-populer-section {
+    padding: 20px 0 50px;
+}
+.blog-populer-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.blog-populer-title {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.5rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.blog-populer-sub {
+    font-size: 0.82rem;
+    color: #888;
+    font-family: 'Inter', sans-serif;
+}
+.blog-lihat-semua {
+    font-size: 0.85rem;
+    color: #c29f73;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.2s;
+    align-self: center;
+}
+.blog-lihat-semua:hover { color: #d4af37; }
+
+/* Grid Populer */
+.blog-populer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.blog-card-populer {
+    background: rgba(20, 20, 20, 0.7);
+    border: 1.5px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    backdrop-filter: blur(10px);
+}
+.blog-card-populer:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+.blog-card-thumb-wrap {
+    position: relative;
+}
+.blog-card-thumb {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+.blog-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(0,0,0,0.65);
+    border: 1px solid #c29f73;
+    color: #c29f73;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+}
+.blog-tag-keamanan {
+    border-color: #e05555;
+    color: #e05555;
+}
+.blog-card-body {
+    padding: 16px;
+}
+.blog-card-judul {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.1rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.blog-card-desc {
+    font-size: 0.85rem;
+    color: #aaa;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    font-family: 'Inter', sans-serif;
+}
+.blog-card-meta {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.blog-card-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.75rem;
+    color: #888;
+    font-family: 'Inter', sans-serif;
+}
+.blog-card-meta svg {
+    width: 13px;
+    height: 13px;
+    color: #c29f73;
+}
+
+/* ---- Artikel Terbaru + Sidebar ---- */
+.blog-terbaru-section {
+    padding: 10px 0 80px;
+}
+.blog-terbaru-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* Kolom Kiri */
+.blog-terbaru-title {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.3rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.blog-terbaru-title svg {
+    width: 20px;
+    height: 20px;
+    color: #c29f73;
+    flex-shrink: 0;
+}
+.blog-terbaru-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.blog-item {
+    display: flex;
+    gap: 14px;
+    background: rgba(20, 20, 20, 0.65);
+    border: 1.5px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    backdrop-filter: blur(8px);
+}
+.blog-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+}
+.blog-item-thumb-wrap {
+    flex-shrink: 0;
+}
+.blog-item-thumb {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+.blog-item-body {
+    padding: 12px 14px 12px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+.blog-item-judul {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 0.95rem;
+    color: #ffffff;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 2px 0;
+}
+.blog-item-ringkasan {
+    font-size: 0.8rem;
+    color: #999;
+    line-height: 1.4;
+    font-family: 'Inter', sans-serif;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.blog-sidebar {
+    position: sticky;
+    top: 90px;
+}
+.blog-sidebar-card {
+    background: rgba(20, 20, 20, 0.75);
+    border: 2px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 22px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.blog-sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+.blog-sidebar-icon svg {
+    width: 32px;
+    height: 32px;
+    color: #8D8C6B;
+}
+.blog-sidebar-title {
+    font-family: 'Averia Serif Libre', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+.blog-sidebar-desc {
+    font-size: 0.88rem;
+    color: #cccccc;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    font-family: 'Inter', sans-serif;
+}
+.blog-sidebar-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Re-use classes dari ContactUs.css:
+   .btn-live-chat, .contact-online-badge, .online-dot
+   sudah tersedia global — tidak perlu duplikasi */
+
+@media (max-width: 768px) {
+    .blog-hero-title { font-size: 2.8rem; }
+    .blog-populer-grid { grid-template-columns: 1fr; }
+    .blog-terbaru-layout { grid-template-columns: 1fr; }
+    .blog-sidebar { position: static; }
+}
+@media (max-width: 480px) {
+    .blog-hero-title { font-size: 2.2rem; }
+    .blog-filter-wrap { gap: 6px; }
+    .blog-filter-btn { font-size: 0.75rem; padding: 5px 12px; }
+}

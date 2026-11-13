@@ -1,22 +1,22 @@
-import { useEffect } from "react";
-import MainLayout from '@/layout/MainLayout';
-import ArticleHero from '@component/Blog/ArticleHero';
-import ArticlePopuler from '@componrnt/Blog/ArticlePopuler';
-import ArticleTerbaru from '@component/Blog/ArticleTerbaru';
-import '@style/Blog.css';
+import { useEffect } from 'react';
+import MainLayout from '@/layouts/MainLayout';
+import ArticleHero from '@/components/Blog/ArticleHero';
+import ArticlePopuler from '@/components/Blog/ArticlePopuler';
+import ArticleTerbaru from '@/components/Blog/ArticleTerbaru';
+import '@/styles/Blog.css';
 
-export default function Blog(){
+export default function Blog() {
     useEffect(() => {
-        document.title = 'Artikel & Tutorial - Dracoola Multimedia';},
-         []);
+        document.title = 'Artikel & Tutorial - Dracoola Multimedia';
+    }, []);
 
-        return (
-            <MainLayout>
+    return (
+        <MainLayout>
             <div className="main-content-bg">
-                <ArticleHero/>
-                <ArticlePopuler/>
-                <ArticleTerbaru/>
+                <ArticleHero />
+                <ArticlePopuler />
+                <ArticleTerbaru />
             </div>
-            </MainLayout>
-        );
+        </MainLayout>
+    );
 }
