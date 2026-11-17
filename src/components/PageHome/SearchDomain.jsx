@@ -6,7 +6,60 @@ export default function DomainSearch() {
 
     const handleSearch = (e) => {
         e.preventDefault();
-        alert(`Mencari domain: ${domain}${extension}`);
+        
+        const trimmed = domain.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '');
+        if (!trimmed) {
+            alert('Silakan masukkan nama domain Anda.');
+            return;
+        }
+
+        let sld = trimmed;
+        let tld = extension.replace(/^\./, '');
+
+        if (trimmed.includes('.')) {
+            const multiPartTlds = ['co.id', 'web.id', 'my.id', 'ac.id', 'sch.id', 'or.id', 'biz.id', 'ai.id'];
+            let matchedMulti = false;
+            for (const m of multiPartTlds) {
+                if (trimmed.endsWith('.' + m)) {
+                    sld = trimmed.slice(0, -(m.length + 1));
+                    tld = m;
+                    matchedMulti = true;
+                    break;
+                }
+            }
+            if (!matchedMulti) {
+                const dotIdx = trimmed.indexOf('.');
+                sld = trimmed.slice(0, dotIdx);
+                tld = trimmed.slice(dotIdx + 1);
+            }
+        }
+
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = 'https://www.dracoola.com/spincheck.php';
+        form.target = '_blank';
+
+        const actionInput = document.createElement('input');
+        actionInput.type = 'hidden';
+        actionInput.name = 'action';
+        actionInput.value = 'check';
+        form.appendChild(actionInput);
+
+        const sldInput = document.createElement('input');
+        sldInput.type = 'hidden';
+        sldInput.name = 'cSSld';
+        sldInput.value = sld;
+        form.appendChild(sldInput);
+
+        const tldInput = document.createElement('input');
+        tldInput.type = 'hidden';
+        tldInput.name = 'ttld[]';
+        tldInput.value = tld;
+        form.appendChild(tldInput);
+
+        document.body.appendChild(form);
+        form.submit();
+        document.body.removeChild(form);
     };
 
     const popularExtensions = [
@@ -67,7 +120,13 @@ export default function DomainSearch() {
 
                     <div className="extensions-grid">
                         {popularExtensions.map((item, index) => (
-                            <div className="extension-card" key={index}>
+                            <div
+                                className="extension-card"
+                                key={index}
+                                onClick={() => setExtension(item.ext)}
+                                style={{ cursor: 'pointer' }}
+                                title={`Pilih ${item.ext}`}
+                            >
                                 <div className="extension-name">
                                     <img
                                         src="/images/bat-icon.png"

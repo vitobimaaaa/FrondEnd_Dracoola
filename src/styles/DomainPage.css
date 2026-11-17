@@ -90,6 +90,15 @@
     padding: 4px 16px;
     border-radius: 4px;
     font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.popular-ext-tag:hover {
+    background: #5a2626;
+    color: #ffffff;
+    transform: translateY(-1px);
 }
 
 .domain-promo {
@@ -265,6 +274,36 @@
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+.pricing-table-scroll {
+    width: 100%;
+}
+.pricing-table-scroll.scroll-active {
+    max-height: 430px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #d5b885 #111;
+}
+.pricing-table-scroll.scroll-active thead th {
+    position: sticky;
+    top: 0;
+    background: #111;
+    z-index: 2;
+    box-shadow: 0 1px 0 #222;
+}
+.pricing-table-scroll.scroll-active::-webkit-scrollbar {
+    width: 9px;
+}
+.pricing-table-scroll.scroll-active::-webkit-scrollbar-track {
+    background: #111;
+}
+.pricing-table-scroll.scroll-active::-webkit-scrollbar-thumb {
+    background: #d5b885;
+    border-radius: 4px;
+}
+.pricing-table-scroll.scroll-active::-webkit-scrollbar-thumb:hover {
+    background: #e3c898;
 }
 
 .pricing-table.new-style {
