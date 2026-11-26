@@ -26,7 +26,6 @@ export function ResellerComparisonTable() {
         }
         return val;
     };
-
     return (
         <section className="reseller-table-section">
             <div className="container">

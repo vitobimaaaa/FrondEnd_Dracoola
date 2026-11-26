@@ -162,7 +162,7 @@
     flex-direction: column;
     gap: 30px;
     margin-top: 40px;
-    max-width: 1110px;
+    max-width: 1150px;
     margin-left:auto;
     margin-right: auto;
     padding: 20px;
@@ -299,8 +299,8 @@
 }
 
 .btn-buy-gold:hover {
-    background: #8D8C6B;
-    color: #0b0a0a;
+    background: #3a3939;
+    color: #c29f73;
 }
 
 
@@ -437,13 +437,20 @@
         padding-left: 0;
         padding-top: 24px;
         align-items: center;
+        text-align: center;
         width: 100%;
+    }
+    .price-label {
+        align-self: center;
     }
     .plan-row-features {
         text-align: left;
     }
 }
 @media (max-width: 768px) {
+    .hosting-list {
+        padding: 10px 0;
+    }
     .hosting-feature-item-horiz {
         min-width: 100%;
     }
@@ -452,6 +459,8 @@
     }
     .hosting-hero-bg {
         opacity: 0.3;
+        right: 0;
+        width: 100%;
     }
     .hosting-hero-bg::before {
         background: rgba(4, 4, 4, 0.7);

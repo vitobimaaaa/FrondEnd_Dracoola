@@ -1,6 +1,4 @@
-import { Link } from 'react-router-dom';
-
-function PlanRow({ name, desc, features, price }) {
+function PlanRow({ name, desc, features, price, linkUSA, linkID }) {
     return (
         <div className="plan-row-card">
             <div className="plan-row-icon">
@@ -45,13 +43,12 @@ function PlanRow({ name, desc, features, price }) {
                     <span className="period"> /month</span>
                 </div>
                 <div className="select-package-label"> Select a Package</div>
-                <Link to="#" className="btn-buy-gold">
+                <a href={linkUSA} target="_blank" rel="noopener noreferrer" className="btn-buy-gold">
                     USA Server
-                </Link>
-
-                <Link to="#" className="btn-buy-gold">
+                </a>
+                <a href={linkID} target="_blank" rel="noopener noreferrer" className="btn-buy-gold">
                     Indonesia Server
-                </Link>
+                </a>
                 <div className="price-sub">*terms and Conditions apply</div>
             </div>
         </div>
@@ -77,6 +74,8 @@ export default function HostingPlans() {
                         'Daily Backup',
                     ]}
                     price="13.500"
+                    linkUSA="https://www.dracoola.com/hsignup.php?pt=&plan=DAWN"
+                    linkID="https://www.dracoola.com/hsignup.php?pt=&plan=DAWN-id"
                 />
                 <PlanRow
                     name="DUSK"
@@ -92,6 +91,8 @@ export default function HostingPlans() {
                         'Daily Backup',
                     ]}
                     price="20.000"
+                    linkUSA="https://www.dracoola.com/hsignup.php?pt=&plan=DUSK"
+                    linkID="https://www.dracoola.com/hsignup.php?pt=&plan=DUSK-id"
                 />
                 <PlanRow
                     name="NIGHT"
@@ -107,6 +108,8 @@ export default function HostingPlans() {
                         'Daily Backup',
                     ]}
                     price="40.000"
+                    linkUSA="https://www.dracoola.com/hsignup.php?pt=&plan=NIGHT"
+                    linkID="https://www.dracoola.com/hsignup.php?pt=&plan=NIGHT-id"
                 />
                 <PlanRow
                     name="MIDNIGHT"
@@ -122,6 +125,8 @@ export default function HostingPlans() {
                         'Daily Backup',
                     ]}
                     price="80.000"
+                    linkUSA="https://www.dracoola.com/hsignup.php?pt=&plan=MIDNIGHT"
+                    linkID="https://www.dracoola.com/hsignup.php?pt=&plan=MIDNIGHT-id"
                 />
             </div>
         </section>

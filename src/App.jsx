@@ -1,4 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
+import ScrollToTop from '@/components/UI/ScrollToTop';
 import Home from '@/pages/Home';
 import Domain from '@/pages/Domain';
 import WebHosting from '@/pages/WebHosting';
@@ -14,7 +15,9 @@ import Blog from '@/pages/Blog';
 
 export default function App() {
   return (
-    <Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/domain" element={<Domain />} />
       <Route path="/web-hosting" element={<WebHosting />} />
@@ -31,5 +34,6 @@ export default function App() {
       <Route path="/blog" element={<Blog />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
+    </>
   );
 }

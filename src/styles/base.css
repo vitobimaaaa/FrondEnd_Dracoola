@@ -58,6 +58,7 @@
 
 html {
     scroll-behavior: auto;
+    overflow-x: hidden;
 }
 
 body {
@@ -89,6 +90,18 @@ img {
     max-width: var(--container-max);
     margin: 0 auto;
     padding: 0 24px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 14px;
+    }
 }
 
 @keyframes fadeInUp {

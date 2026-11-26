@@ -99,20 +99,38 @@
     transition: all var(--transition-fast);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 860px) {
+    .navbar {
+        top: 12px;
+        padding: 0 12px;
+    }
+    .navbar-inner {
+        padding: 0 18px;
+        height: 62px;
+        border-radius: 32px;
+    }
+    .navbar-logo img {
+        height: 32px;
+    }
     .navbar-menu {
         display: none;
         position: absolute;
-        top: 70px;
+        top: calc(100% + 10px);
         left: 0;
         right: 0;
         flex-direction: column;
-        background: rgba(10, 10, 10, 0.98);
+        background: rgba(12, 12, 12, 0.98);
         padding: 16px;
-        border-bottom: 1px solid var(--border-subtle);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
     }
     .navbar-menu.open {
         display: flex;
+    }
+    .navbar-menu a {
+        width: 100%;
+        text-align: center;
     }
     .mobile-toggle {
         display: flex;
