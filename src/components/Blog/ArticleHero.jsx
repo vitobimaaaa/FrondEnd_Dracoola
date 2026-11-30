@@ -33,7 +33,7 @@ export default function ArticleHero(){
                     type="text"
                     placeholder="Cari artikel..." 
                     value={search}
-                    onChange={e => setSearch(e.target.value)}
+                    onChange={e => setSearchQuery(e.target.value)}
                 />
                 <svg className="blog-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <circle cx="11" cy="11" r="8"></circle>
@@ -44,8 +44,9 @@ export default function ArticleHero(){
             <div className="blog-filter-wrap">
                 {KATEGORI.map(k =>(
                     <button
+                        type="button"
                         key={k}
-                        className={`blog-filter-btn${aktif === k ? ' aktif' : ''} ` }
+                        className={`blog-filter-btn${aktif === k ? ' aktif' : ''}`}
                         onClick={() => setAktif(k)}
                     >
                         {k}

@@ -32,7 +32,7 @@ export default function ResellerComparisonTable() {
     };
 
     return (
-        <section className="reseller-table-section">
+        <section className="reseller-table-section" id="compare">
             <div className="container">
                 <div className="reseller-table-wrapper">
                     <table className="reseller-comp-table">

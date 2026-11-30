@@ -3,8 +3,10 @@ function PlanRow({ name, desc, features, price, linkUSA, linkID }) {
         <div className="plan-row-card">
             <div className="plan-row-icon">
                 <img
-                    src="/images/server-cloud-3d.png"
+                    src="/images/server-cloud-3d.webp"
                     alt={name}
+                    loading="lazy"
+                    decoding="async"
                     onError={(e) => {
                         e.target.onerror = null;
                         e.target.src = '/images/logo.png';

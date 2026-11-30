@@ -82,7 +82,10 @@
     font-family: 'Inter', sans-serif;
     padding: 6px 16px;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+}
+.blog-filter-btn:active {
+    transform: scale(0.97);
 }
 .blog-filter-btn:hover {
     background: rgba(194, 159, 115, 0.15);
@@ -150,8 +153,9 @@
     border: 1.5px solid rgba(255,255,255,0.08);
     border-radius: 14px;
     overflow: hidden;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-    backdrop-filter: blur(10px);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
 }
 .blog-card-populer:hover {
     transform: translateY(-4px);
@@ -261,8 +265,9 @@
     border: 1.5px solid rgba(255,255,255,0.07);
     border-radius: 12px;
     overflow: hidden;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    backdrop-filter: blur(8px);
+    transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
 }
 .blog-item:hover {
     transform: translateY(-2px);
@@ -314,7 +319,8 @@
     border: 2px solid rgba(255,255,255,0.08);
     border-radius: 16px;
     padding: 22px;
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     box-shadow: 0 4px 20px rgba(0,0,0,0.3);
 }
 .blog-sidebar-header {

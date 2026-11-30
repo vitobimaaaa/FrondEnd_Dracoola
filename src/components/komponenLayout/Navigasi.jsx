@@ -22,6 +22,10 @@ export default function Navbar() {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
+    useEffect(() => {
+        setMenuOpen(false);
+    }, [location.pathname]);
+
     const menuItems = [
         { label: 'Home', href: '/' },
         { label: 'Domain', href: '/domain' },
@@ -33,7 +37,7 @@ export default function Navbar() {
     return (
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
             <div className="container navbar-inner">
-                <Link to="/" className="navbar-logo">
+                <Link to="/" className="navbar-logo" onClick={() => setMenuOpen(false)}>
                     <img src="/images/logo.png" alt="Dracoola Logo" className="navbar-logo-img" />
                 </Link>
 
@@ -52,7 +56,7 @@ export default function Navbar() {
                 </ul>
 
                 <div className="navbar-actions">
-                    <Link to="/login" className="btn btn-outline btn-sm">
+                    <Link to="/login" className="btn btn-outline btn-sm" onClick={() => setMenuOpen(false)}>
                         Login
                     </Link>
                     <button

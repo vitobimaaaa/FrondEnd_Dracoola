@@ -1,7 +1,7 @@
 const ARTIKEL_TERBARU = [
     {
         id: 1,
-        thumbnail: '/images/article-hosting.jpg', // <-- [UBAH GAMBAR 1] Taruh file gambar di folder public/images/
+        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 1] Taruh file gambar di folder public/images/
         tag: 'KEAMANAN',                         // <-- [UBAH KATEGORI/TAG 1]
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', // <-- [UBAH JUDUL 1]
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 1]
@@ -11,7 +11,7 @@ const ARTIKEL_TERBARU = [
     },
     {
         id: 2,
-        thumbnail: '/images/article-hosting.jpg', // <-- [UBAH GAMBAR 2]
+        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 2]
         tag: 'KEAMANAN',                         // <-- [UBAH KATEGORI/TAG 2]
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', // <-- [UBAH JUDUL 2]
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 2]
@@ -21,7 +21,7 @@ const ARTIKEL_TERBARU = [
     },
     {
         id: 3,
-        thumbnail: '/images/article-hosting.jpg', // <-- [UBAH GAMBAR 3]
+        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 3]
         tag: 'KEAMANAN',                         // <-- [UBAH KATEGORI/TAG 3]
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', // <-- [UBAH JUDUL 3]
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 3]
@@ -31,7 +31,7 @@ const ARTIKEL_TERBARU = [
     },
     {
         id: 4,
-        thumbnail: '/images/article-hosting.jpg', 
+        thumbnail: '/images/article-hosting.webp', 
         tag: 'KEAMANAN',                         
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 4]
@@ -41,7 +41,7 @@ const ARTIKEL_TERBARU = [
     },
     {
         id: 5,
-        thumbnail: '/images/article-hosting.jpg', 
+        thumbnail: '/images/article-hosting.webp', 
         tag: 'KEAMANAN',                         
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 5]
@@ -51,7 +51,7 @@ const ARTIKEL_TERBARU = [
     },
     {
         id: 6,
-        thumbnail: '/images/article-hosting.jpg',
+        thumbnail: '/images/article-hosting.webp',
         tag: 'KEAMANAN',                         
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 6]
@@ -61,7 +61,7 @@ const ARTIKEL_TERBARU = [
     },
     {
         id: 7,
-        thumbnail: '/images/article-hosting.jpg', 
+        thumbnail: '/images/article-hosting.webp', 
         tag: 'KEAMANAN',                         
         judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
         ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 7]
@@ -95,7 +95,7 @@ export default function ArticleTerbaru(){
                             {ARTIKEL_TERBARU.map(a => (
                                 <article key={a.id} className="blog-item">
                                     <div className="blog-item-thumb-wrap">
-                                        <img src={a.thumbnail} alt={a.judul} className="blog-item-thumb" />
+                                        <img src={a.thumbnail} alt={a.judul} className="blog-item-thumb" loading="lazy" decoding="async" />
                                     </div>
                                     <div className="blog-item-body">
                                         <span className="blog-tag blog-tag-keamanan">{a.tag}</span>

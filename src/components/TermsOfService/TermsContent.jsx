@@ -5,7 +5,6 @@ import '@/styles/TermOfService.css';
 export default function TermsContent() {
     useEffect(() => {
         document.title = 'Terms of Service - Dracoola Multimedia';
-        window.scrollTo(0, 0);
     }, []);
 
     return (

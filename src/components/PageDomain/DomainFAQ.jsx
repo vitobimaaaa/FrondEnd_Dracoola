@@ -72,7 +72,7 @@ export default function DomainFAQ({ faqs }) {
                             className={`domain-faq-item ${openIndex === index ? 'open' : ''}`}
                             key={index}
                         >
-                            <button className="domain-faq-question" onClick={() => toggleFAQ(index)}>
+                            <button type="button" className="domain-faq-question" onClick={() => toggleFAQ(index)} aria-expanded={openIndex === index}>
                                 <svg
                                     className="domain-faq-arrow"
                                     fill="none"

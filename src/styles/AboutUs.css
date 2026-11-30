@@ -43,8 +43,8 @@
     grid-template-columns: 1fr 1fr;
     gap: 32px;
     background: rgba(20, 20, 20, 0.72);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     border: 1px solid var(--border-subtle);
     border-radius: 20px;
     padding: 44px 30px;
@@ -175,8 +175,8 @@
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     background: rgba(20, 20, 20, 0.72);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     border: 1px solid var(--border-subtle);
     border-radius: 20px;
     padding: 40px;
@@ -268,8 +268,8 @@
     align-items: center;
     gap: 40px;
     background: rgba(20, 20, 20, 0.75);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     border: 1px solid var(--border-subtle);
     border-radius: 20px;
     padding: 44px 48px;

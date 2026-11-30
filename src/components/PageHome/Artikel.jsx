@@ -6,7 +6,7 @@ export default function ArticlesSection({ articles }) {
             title: 'Cara Memilih Hosting Terbaik Untuk Website Anda',
             excerpt:
                 'Memilih hosting yang tepat adalah langkah penting untuk memastikan website Anda berjalan dengan lancar dan stabil.',
-            image: '/images/article-hosting.jpg',
+            image: '/images/article-hosting.webp',
             date: '1 Juni 2025',
             readTime: '5 min read',
         },
@@ -14,7 +14,7 @@ export default function ArticlesSection({ articles }) {
             title: 'Panduan Lengkap Registrasi Domain .ID',
             excerpt:
                 'Pelajari langkah-langkah mudah untuk mendaftarkan domain .id dan membangun identitas digital Anda.',
-            image: '/images/article-hosting.jpg',
+            image: '/images/article-hosting.webp',
             date: '28 Mei 2025',
             readTime: '4 min read',
         },
@@ -22,7 +22,7 @@ export default function ArticlesSection({ articles }) {
             title: 'Tips Mengamankan Website dari Serangan Cyber',
             excerpt:
                 'Keamanan website adalah prioritas utama. Simak tips dan trik untuk melindungi website Anda dari ancaman cyber.',
-            image: '/images/article-hosting.jpg',
+            image: '/images/article-hosting.webp',
             date: '20 Mei 2025',
             readTime: '6 min read',
         },
@@ -48,6 +48,7 @@ export default function ArticlesSection({ articles }) {
                                     alt={article.title}
                                     className="article-card-image"
                                     loading="lazy"
+                                    decoding="async"
                                 />
                             </div>
                             <div className="article-card-body">

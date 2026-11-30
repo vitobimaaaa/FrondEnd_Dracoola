@@ -124,7 +124,7 @@ export default function FAQSection() {
                         const isOpen = openIndex === index;
                         return (
                             <div className={`faq-accordion-item ${isOpen ? 'open' : ''}`} key={index}>
-                                <button className="faq-question-btn" onClick={() => toggleFAQ(index)}>
+                                <button type="button" className="faq-question-btn" onClick={() => toggleFAQ(index)} aria-expanded={isOpen}>
                                     <svg
                                         className="faq-arrow-icon"
                                         viewBox="0 0 24 24"

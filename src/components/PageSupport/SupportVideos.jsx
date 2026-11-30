@@ -4,7 +4,7 @@ export default function SupportVideos() {
             id: 1,
             title: 'Cara Memilih Hosting Terbaik Untuk Website Anda',
             desc: 'Ikuti video tutorial langkah demi langkah untuk memilih spesifikasi server dan paket hosting yang tepat untuk kebutuhan bisnis Anda.',
-            thumbnail: '/images/thumbnail.jpg',
+            thumbnail: '/images/thumbnail.webp',
             badge: 'Creative YouTube',
             url: 'https://youtu.be/8Pz21omzKYY?si=xOjSu3-ZUel6erdc'
         },
@@ -12,7 +12,7 @@ export default function SupportVideos() {
             id: 2,
             title: 'Cara Memilih Hosting Terbaik Untuk Website Anda',
             desc: 'Ikuti video tutorial langkah demi langkah untuk memilih spesifikasi server dan paket hosting yang tepat untuk kebutuhan bisnis Anda.',
-            thumbnail: '/images/thumbnail.jpg',
+            thumbnail: '/images/thumbnail.webp',
             badge: 'Creative YouTube',
             url: 'https://www.youtube.com/watch?v=GANTI_ID_VIDEO_2'
         },
@@ -20,7 +20,7 @@ export default function SupportVideos() {
             id: 3,
             title: 'Cara Memilih Hosting Terbaik Untuk Website Anda',
             desc: 'Ikuti video tutorial langkah demi langkah untuk memilih spesifikasi server dan paket hosting yang tepat untuk kebutuhan bisnis Anda.',
-            thumbnail: '/images/thumbnail.jpg',
+            thumbnail: '/images/thumbnail.webp',
             badge: 'Creative YouTube',
             url: 'https://www.youtube.com/watch?v=GANTI_ID_VIDEO_3'
         },
@@ -45,6 +45,7 @@ export default function SupportVideos() {
                                     alt={video.title}
                                     className="video-thumb-img"
                                     loading="lazy"
+                                    decoding="async"
                                 />
                                 <div className="video-thumb-overlay">
                                     <a

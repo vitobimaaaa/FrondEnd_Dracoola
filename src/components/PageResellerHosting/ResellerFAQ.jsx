@@ -83,8 +83,10 @@ export default function ResellerFAQ() {
                                 className={`reseller-faq-item ${isOpen ? 'open' : ''}`}
                             >
                                 <button
+                                    type="button"
                                     className="reseller-faq-question"
                                     onClick={() => toggleFAQ(index)}
+                                    aria-expanded={isOpen}
                                 >
                                     <svg
                                         className="reseller-faq-chevron"

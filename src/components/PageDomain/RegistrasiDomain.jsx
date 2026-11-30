@@ -24,10 +24,11 @@ export default function WhyDracoola() {
                 <div className="why-banner-box">
                     <div className="why-banner-left">
                         <img
-                            src="/images/globe-icon.png"
+                            src="/images/globe-icon.webp"
                             alt="Globe Icon"
                             className="why-globe-icon"
                             loading="lazy"
+                            decoding="async"
                         />
                     </div>
 

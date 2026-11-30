@@ -12,8 +12,8 @@
 }
 .navbar-inner {
     background: rgba(15, 15, 15, 0.35);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border: 1px solid var(--border-subtle);
     border-radius: 40px;
     padding: 0 30px;
@@ -60,7 +60,7 @@
     font-weight: 500;
     color: var(--text-secondary);
     border-radius: 6px;
-    transition: all var(--transition-fast);
+    transition: color var(--transition-fast), background-color var(--transition-fast);
     white-space: nowrap;
 }
 
@@ -96,7 +96,18 @@
     height: 2px;
     background: var(--text-primary);
     border-radius: 2px;
-    transition: all var(--transition-fast);
+    transition: transform var(--transition-fast), opacity var(--transition-fast), background-color var(--transition-fast);
+}
+
+@keyframes navMenuDrop {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media (max-width: 860px) {
@@ -127,6 +138,7 @@
     }
     .navbar-menu.open {
         display: flex;
+        animation: navMenuDrop 0.18s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
     .navbar-menu a {
         width: 100%;

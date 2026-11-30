@@ -15,7 +15,7 @@
     right: -20%;
     width: 90%;
     height: 100%;
-    background-image: url('/images/cloud-server.png');
+    background-image: url('/images/cloud-server.webp');
     background-size: cover;
     background-position: right center;
     background-repeat: no-repeat;
@@ -176,7 +176,7 @@
     display: flex;
     align-items: center;
     gap: 20px;
-    transition: all var(--transition-normal);
+    transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
 }
 
 .plan-row-card:hover {
@@ -290,9 +290,12 @@
     border-radius: 9px;
     text-align: center;
     width: 100%;
-    transition: all var(--transition-fast);
+    transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
     font-size: 1rem;
     display: inline-block;
+}
+.btn-buy-gold:active {
+    transform: scale(0.98);
 }
 .btn-buy-gold + .btn-buy-gold {
     margin-top: 10px;
@@ -382,7 +385,7 @@
     width: 18px;
     height: 18px;
     color: #8D8C6B;
-    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.2s ease;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.16s ease;
     flex-shrink: 0;
 }
 
@@ -398,7 +401,7 @@
 .hosting-faq-answer {
     display: grid;
     grid-template-rows: 0fr;
-    transition: grid-template-rows 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: grid-template-rows 0.26s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .hosting-faq-item.open .hosting-faq-answer {
@@ -406,7 +409,14 @@
 }
 
 .hosting-faq-answer-inner {
-    overflow: hidden;}
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.hosting-faq-item.open .hosting-faq-answer-inner {
+    opacity: 1;
+}
 
 .hosting-faq-answer-inner p {
     padding: 0 20px 18px 52px;

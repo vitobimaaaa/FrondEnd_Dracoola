@@ -1,15 +1,20 @@
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
+
 export default function PageTransition({ children, pageKey }) {
+    const shouldReduceMotion = useReducedMotion();
+
     return (
-        <AnimatePresence mode="wait">
-            <motion.div
-                key={pageKey}
-                initial={{ opacity: 0, x: 24 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -24 }}
-                transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-            >
-                {children}
-            </motion.div>
-        </AnimatePresence>
-    ); }
+        <motion.div
+            key={pageKey}
+            initial={shouldReduceMotion ? false : { opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={
+                shouldReduceMotion
+                    ? { duration: 0 }
+                    : { duration: 0.5, ease: [0.25, 1, 0.40, 1] }
+            }
+        >
+            {children}
+        </motion.div>
+    );
+}

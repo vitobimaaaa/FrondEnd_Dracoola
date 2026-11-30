@@ -50,12 +50,13 @@
 
 .contact-card {
     background: rgba(20, 20, 20, 0.7);
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     border: 2px solid rgba(255, 255, 255, 0.08);
     border-radius: 16px;
     padding: 23px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-    transition: all 0.3s ease;
+    transition: border-color 0.2s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
 }
 
 .contact-card-header {
@@ -70,7 +71,7 @@
     width: 30px;
     height: 30px;
     border-radius: 15px;
-    background: rgbaa(194, 159, 115, 0.12);
+    background: rgba(194, 159, 115, 0.12);
 }
 
 .contact-card-icon svg {
@@ -112,11 +113,11 @@
     background: #c29f73;
     color: #000000;
     font-weight: 700;
-    font-size: 0.9;
+    font-size: 0.9rem;
     padding: 10px 12px;
     border-radius: 10px;
     text-decoration: none;
-    transition: all 0.2 ease;
+    transition: background-color 0.18s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), color 0.18s ease;
 }
 
 .btn-live-chat:hover {
@@ -224,8 +225,8 @@
 }
 
 .contact-detail-icon svg {
-    width: 18;
-    height: 18;
+    width: 18px;
+    height: 18px;
 }
 
 .contact-detail-text {
@@ -245,7 +246,7 @@
     color: #e5e5e5;
     font-weight: 600;
     text-decoration: none;
-    transition: color 0.2 ease;
+    transition: color 0.18s ease;
 }
 
 a.contact-detail-value:hover {
@@ -288,7 +289,7 @@ a.contact-detail-value:hover {
     font-size: 0.9rem;
     font-weight: 600;
     text-decoration: none;
-    transition: all 0.2s ease;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.16s ease;
 }
 
 .btn-map svg {

@@ -13,9 +13,10 @@ export default function DomainPromo() {
                     <div className="promo-card-inner">
                         <div className="promo-image-wrapper">
                             <img
-                                src="/images/promo-com.png"
+                                src="/images/promo-com.webp"
                                 alt="Promo Domain .COM"
                                 className="promo-image-v2"
+                                decoding="async"
                             />
                         </div>
                         <div className="promo-content-wrapper">

@@ -1,19 +1,19 @@
 export default function PremiumFeatures() {
     const features = [
         {
-            image: '/images/feat-privacy.png',
+            image: '/images/feat-privacy.webp',
             title: 'Free Whois Privacy',
             description:
                 'Lindungi informasi pribadi Anda dari akses publik dengan layanan WHOIS Privacy gratis pada ekstensi domain yang mendukung.',
         },
         {
-            image: '/images/feat-dns.png',
+            image: '/images/feat-dns.webp',
             title: 'DNS Management',
             description:
                 'Kelola DNS Record seperti A Record, CNAME, MX, TXT, dan lainnya dengan mudah melalui control panel yang praktis.',
         },
         {
-            image: '/images/feat-activation.png',
+            image: '/images/feat-activation.webp',
             title: 'Activation Instant',
             description:
                 'Setelah pembayaran berhasil diverifikasi, domain akan diproses dan diaktifkan sesuai kebijakan masing-masing ekstensi.',
@@ -37,7 +37,7 @@ export default function PremiumFeatures() {
                         {features.map((feature, index) => (
                             <div className="premium-feature-card" key={index}>
                                 <div className="feature-image-wrapper">
-                                    <img src={feature.image} alt={feature.title} loading="lazy" />
+                                    <img src={feature.image} alt={feature.title} loading="lazy" decoding="async" />
                                 </div>
                                 <div className="feature-text-content">
                                     <h4>{feature.title}</h4>

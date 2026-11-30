@@ -83,7 +83,7 @@ export default function HostingFAQ({ faqs }) {
                                 className={`hosting-faq-item ${isOpen ? 'open' : ''}`}
                                 key={index}
                             >
-                                <button className="hosting-faq-question" onClick={() => toggleFAQ(index)}>
+                                <button type="button" className="hosting-faq-question" onClick={() => toggleFAQ(index)} aria-expanded={isOpen}>
                                     <svg
                                         className="hosting-faq-arrow"
                                         fill="none"

@@ -1,7 +1,7 @@
 const ARTIKEL_POPULER = [
     {
         id: 1, 
-        thumbnail: '/images/article-hosting.jpg', // <-- [UBAH GAMBAR 1] Taruh file gambar di folder public/images/
+        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 1] Taruh file gambar di folder public/images/
         tag: 'TUTORIAL',                         // <-- [UBAH KATEGORI/TAG 1] Contoh: 'TUTORIAL', 'HOSTING', 'BERITA'
         judul: 'Cara memilih hosting terbaik untuk website anda', // <-- [UBAH JUDUL ARTIKEL 1]
         deskripsi: 'Panduan lengkap memilih layanan hosting yang tepat, cepat, dan terjangkau sesuai kebutuhan website anda.', // <-- [UBAH RINGKASAN/DESKRIPSI 1]
@@ -11,7 +11,7 @@ const ARTIKEL_POPULER = [
     },
     {
         id: 2,
-        thumbnail: '/images/article-hosting.jpg', // <-- [UBAH GAMBAR 2] Taruh file gambar di folder public/images/
+        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 2] Taruh file gambar di folder public/images/
         tag: 'TUTORIAL',                         // <-- [UBAH KATEGORI/TAG 2]
         judul: 'Cara memilih hosting terbaik untuk website anda', // <-- [UBAH JUDUL ARTIKEL 2]
         deskripsi: 'Panduan lengkap memilih layanan hosting yang tepat, aman, tejangkau dengan fitur-fitur unggulan terbaik', // <-- [UBAH RINGKASAN/DESKRIPSI 2]
@@ -45,7 +45,7 @@ export default function ArticlePopuler(){
                 {ARTIKEL_POPULER.map(a => (
                     <article key={a.id} className="blog-card-populer">
                         <div className="blog-card-thumb-wrap">
-                            <img src={a.thumbnail} alt={a.judul} className="blog-card-thumb"/>
+                            <img src={a.thumbnail} alt={a.judul} className="blog-card-thumb" loading="lazy" decoding="async" />
                             <span className="blog-tag">{a.tag}</span>
                         </div>
                         <div className="blog-card-body">

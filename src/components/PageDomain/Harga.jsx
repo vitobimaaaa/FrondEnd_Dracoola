@@ -89,7 +89,7 @@ export default function DomainPricing() {
     const [filter, setFilter] = useState('populer');
     const displayDomains = filter === 'populer' ? domainPopuler : domainSemua;
     return (
-        <section className="pricing-table-section">
+        <section className="pricing-table-section" id="pricing">
             <div className="container">
                 <div className="pricing-header">
                     <h2 className="pricing-title">Domain Tersedia</h2>
