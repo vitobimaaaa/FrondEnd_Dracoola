@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom';
-
 export default function ResellerPlans() {
     const plans = [
         {
@@ -98,9 +96,14 @@ export default function ResellerPlans() {
                                         </li>
                                     ))}
                                 </ul>
-                                <Link to="#compare" className="reseller-btn-join">
+                                <a
+                                    href="https://www.dracoola.com/resellerhosting.php"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="reseller-btn-join"
+                                >
                                     Bergabung Sekarang
-                                </Link>
+                                </a>
                             </div>
                         </div>
                     ))}

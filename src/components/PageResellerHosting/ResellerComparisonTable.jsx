@@ -1,10 +1,8 @@
-import { Link } from 'react-router-dom';
-
 export default function ResellerComparisonTable() {
     const tableData = [
-        { feature: 'Web Space (SSD NVMe)', sanctuary: '3 GB', obituary: '6 GB', sanctuaryCrown: '12 GB' },
+        { feature: 'Web Space (SSD NVMe)', sanctuary: '20 GB', obituary: '30 GB', sanctuaryCrown: '50 GB' },
         { feature: 'Bandwidth / Bulan', sanctuary: 'Unmetered', obituary: 'Unmetered', sanctuaryCrown: 'Unmetered' },
-        { feature: 'Akun Hosting', sanctuary: 'Hingga 20', obituary: 'Hingga 40', sanctuaryCrown: 'Hingga 80' },
+        { feature: 'Akun Hosting', sanctuary: 'Hingga 20', obituary: 'Hingga 30', sanctuaryCrown: 'Hingga 50' },
         { feature: 'Addon Domain', sanctuary: 'Unlimited', obituary: 'Unlimited', sanctuaryCrown: 'Unlimited' },
         { feature: 'cPanel & WHM', sanctuary: true, obituary: true, sanctuaryCrown: true },
         { feature: 'LiteSpeed Web Server', sanctuary: true, obituary: true, sanctuaryCrown: true },
@@ -55,26 +53,41 @@ export default function ResellerComparisonTable() {
                             ))}
                             <tr className="price-row">
                                 <td>Harga / Bulan</td>
-                                <td>Rp75.000</td>
-                                <td>Rp125.000</td>
-                                <td>Rp225.000</td>
+                                <td>Rp300.000</td>
+                                <td>Rp560.000</td>
+                                <td>Rp1.040.000</td>
                             </tr>
                             <tr className="btn-row">
                                 <td></td>
                                 <td>
-                                    <Link to="#" className="reseller-table-btn">
+                                    <a
+                                        href="https://www.dracoola.com/resellerhosting.php"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="reseller-table-btn"
+                                    >
                                         Pilih Paket
-                                    </Link>
+                                    </a>
                                 </td>
                                 <td>
-                                    <Link to="#" className="reseller-table-btn">
+                                    <a
+                                        href="https://www.dracoola.com/resellerhosting.php"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="reseller-table-btn"
+                                    >
                                         Pilih Paket
-                                    </Link>
+                                    </a>
                                 </td>
                                 <td>
-                                    <Link to="#" className="reseller-table-btn">
+                                    <a
+                                        href="https://www.dracoola.com/resellerhosting.php"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="reseller-table-btn"
+                                    >
                                         Pilih Paket
-                                    </Link>
+                                    </a>
                                 </td>
                             </tr>
                         </tbody>
