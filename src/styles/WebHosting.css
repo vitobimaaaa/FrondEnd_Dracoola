@@ -447,12 +447,18 @@
         font-size: 2.5rem;
     }
     .hosting-hero-bg {
-        opacity: 0.3;
+        opacity: 0.85;
         right: 0;
         width: 100%;
+        background-position: 52% center;
     }
     .hosting-hero-bg::before {
-        background: rgba(4, 4, 4, 0.7);
+        background: linear-gradient(
+            180deg,
+            rgba(4, 4, 4, 0.45) 0%,
+            rgba(4, 4, 4, 0.55) 60%,
+            rgba(10, 10, 10, 0.85) 100%
+        );
     }
     .plan-row-features {
         grid-template-columns: 1fr;
