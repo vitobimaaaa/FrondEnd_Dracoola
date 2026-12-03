@@ -5,7 +5,7 @@ import DomainSearch from '@/components/PageHome/SearchDomain';
 import HostingPlans from '@/components/PageHome/HostingPlans';
 import TechFeatures from '@/components/PageHome/FiturTeknologi';
 import ArticlesSection from '@/components/PageHome/Artikel';
-import { articlesData } from '@/data/homeData';
+import { articlesData } from '@/data/articleData';
 import '@/styles/HomePage.css';
 
 export default function Home({ articles = articlesData }) {
