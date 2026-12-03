@@ -250,6 +250,18 @@
     background: #e3c898;
 }
 
+.search-error-msg {
+    color: #e8912e;
+    font-size: 0.9rem;
+    text-align: center;
+    margin: -32px auto 32px;
+}
+
+.domain-hero-error {
+    text-align: left;
+    margin: -12px 0 18px;
+}
+
 .extensions-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);

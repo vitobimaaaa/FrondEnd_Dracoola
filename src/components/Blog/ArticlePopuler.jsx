@@ -1,48 +1,62 @@
 const ARTIKEL_POPULER = [
     {
-        id: 1, 
-        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 1] Taruh file gambar di folder public/images/
-        tag: 'TUTORIAL',                         // <-- [UBAH KATEGORI/TAG 1] Contoh: 'TUTORIAL', 'HOSTING', 'BERITA'
-        judul: 'Cara memilih hosting terbaik untuk website anda', // <-- [UBAH JUDUL ARTIKEL 1]
-        deskripsi: 'Panduan lengkap memilih layanan hosting yang tepat, cepat, dan terjangkau sesuai kebutuhan website anda.', // <-- [UBAH RINGKASAN/DESKRIPSI 1]
-        views: '12k views',                       // <-- [UBAH JUMLAH VIEW 1]
-        tanggal: '12 Maret 2026',                 // <-- [UBAH TANGGAL 1]
-        baca: '5 menit baca',                     // <-- [UBAH ESTIMASI WAKTU BACA 1]
+        id: 1,
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'TUTORIAL',
+        judul: 'Cara memilih hosting terbaik untuk website anda',
+        deskripsi: 'Panduan lengkap memilih layanan hosting yang tepat, cepat, dan terjangkau sesuai kebutuhan website anda.',
+        views: '12k views',
+        tanggal: '12 Maret 2026',
+        baca: '5 menit baca',
     },
     {
         id: 2,
-        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 2] Taruh file gambar di folder public/images/
-        tag: 'TUTORIAL',                         // <-- [UBAH KATEGORI/TAG 2]
-        judul: 'Cara memilih hosting terbaik untuk website anda', // <-- [UBAH JUDUL ARTIKEL 2]
-        deskripsi: 'Panduan lengkap memilih layanan hosting yang tepat, aman, tejangkau dengan fitur-fitur unggulan terbaik', // <-- [UBAH RINGKASAN/DESKRIPSI 2]
-        views: '11k views',                       // <-- [UBAH JUMLAH VIEW 2]
-        tanggal: '10 Maret 2026',                 // <-- [UBAH TANGGAL 2]
-        baca: '6 mnt baca',                       // <-- [UBAH ESTIMASI WAKTU BACA 2]
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'TUTORIAL',
+        judul: 'Cara memilih hosting terbaik untuk website anda',
+        deskripsi: 'Panduan lengkap memilih layanan hosting yang tepat, aman, tejangkau dengan fitur-fitur unggulan terbaik',
+        views: '11k views',
+        tanggal: '10 Maret 2026',
+        baca: '6 mnt baca',
     },
-    // CATATAN UNTUK NON-IT:
-    // Kalau mau tambah artikel ke-3, cukup copy dari { id: 2 ... } sampai tanda koma penutupnya, 
-    // lalu paste di bawah sini dan ganti id-nya jadi 3.
 ];
 
-export default function ArticlePopuler(){
+export default function ArticlePopuler({ search = '', aktif = 'Semua Artikel', onViewAll }) {
+    const q = search.trim().toLowerCase();
+    const k = aktif.toLowerCase();
+    const filtered = ARTIKEL_POPULER.filter((a) => {
+        const text = `${a.tag} ${a.judul} ${a.deskripsi}`.toLowerCase();
+        const matchSearch = !q || text.includes(q);
+        const matchKategori = aktif === 'Semua Artikel' || a.tag.toLowerCase() === k || text.includes(k);
+        return matchSearch && matchKategori;
+    });
+
+    if (filtered.length === 0) return null;
+
     return (
         <section className="blog-populer-section">
             <div className="blog-container">
                 <div className="blog-populer-header">
                     <div>
-                        {/* <-- [UBAH JUDUL SECTION] */}
                         <h2 className="blog-populer-title">Artikel Populer</h2>
-                        
-                        {/* <-- [UBAH SUBJUDUL SECTION] */}
                         <p className="blog-populer-sub">Artikel yang paling sering dibaca dan dikunjungi</p>
                     </div>
 
-                    {/* <-- [UBAH LINK & TEKS TOMBOL LIHAT SEMUA] */}
-                    <a href="#" className="blog-lihat-semua">Lihat Semua Artikel →</a>
+                    <a
+                        href="#artikel-terbaru"
+                        className="blog-lihat-semua"
+                        onClick={(e) => {
+                            e.preventDefault();
+                            if (onViewAll) onViewAll();
+                            document.getElementById('artikel-terbaru')?.scrollIntoView({ behavior: 'smooth' });
+                        }}
+                    >
+                        Lihat Semua Artikel →
+                    </a>
                 </div>
             
             <div className="blog-populer-grid">
-                {ARTIKEL_POPULER.map(a => (
+                {filtered.map(a => (
                     <article key={a.id} className="blog-card-populer">
                         <div className="blog-card-thumb-wrap">
                             <img src={a.thumbnail} alt={a.judul} className="blog-card-thumb" loading="lazy" decoding="async" />

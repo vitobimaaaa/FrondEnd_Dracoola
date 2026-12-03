@@ -119,7 +119,6 @@
     flex-wrap: nowrap;
 }
 
-.faq-btn-chat,
 .btn-live-chat {
     display: inline-flex;
     align-items: center;
@@ -136,20 +135,17 @@
     transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.faq-btn-chat:hover,
 .btn-live-chat:hover {
     background: #212020;
     transform: translateY(-1px);
 }
 
-.faq-btn-chat svg,
 .btn-live-chat svg {
     width: 14px;
     height: 14px;
 }
 
 .contact-online-badge,
-.faq-status-online,
 .faq-online-badge {
     display: inline-flex;
     align-items: center;
@@ -162,7 +158,6 @@
 }
 
 .online-dot,
-.faq-status-dot,
 .faq-online-dot {
     width: 8px;
     height: 8px;

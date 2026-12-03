@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 export default function SupportFAQ() {
     const [openIndex, setOpenIndex] = useState(null);
 
@@ -8,7 +9,7 @@ export default function SupportFAQ() {
     const faqs = [
         {
             q: 'Apa saja lokasi server yang tersedia di Dracoola?',
-            a: 'Lokasi server yang tersedia bergantung pada layanan dan paket yang kamu pilih. Pemilihan lokasi server dapat disesuaikan dengan target pengunjung website agar akses website dapat berjalan secara optimal. Catatan: Kalau Dracoola punya lokasi spesifik seperti Indonesia, Singapura, Amerika, Eropa, sebaiknya nama lokasinya disebutkan langsung di sini agar lebih informatif.',
+            a: 'Lokasi server yang tersedia di Dracoola meliputi server Indonesia dan Amerika Serikat (USA), tergantung paket layanan yang dipilih. Pemilihan lokasi server dapat disesuaikan dengan target pengunjung website agar akses website berjalan secara optimal.',
         },
         {
             q: 'Bagaimana cara memilih lokasi server yang tepat?',
@@ -156,11 +157,16 @@ export default function SupportFAQ() {
                             </div>
 
                             <div className="support-help-actions">
-                                <a href="#" className="btn-help-outline">
+                                <Link to="/contact" className="btn-help-outline">
                                     Kirim Tiket
-                                </a>
-                                <a href="#" className="btn-help-gold">
-                                    Hubungi Sekarang 
+                                </Link>
+                                <a
+                                    href="https://wa.me/6281234567890"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="btn-help-gold"
+                                >
+                                    Hubungi Sekarang
                                 </a>
                             </div>
                         </div>

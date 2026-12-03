@@ -58,7 +58,7 @@ export default function ResellerFAQ() {
         },
         {
             q: 'Apakah tersedia backup data?',
-            a: 'Ketersediaan dan frekuensi backup mengikuti fitur pada paket Reseller Hosting yang dipilih. Backup dapat membantu mengurangi risiko kehilangan data apabila terjadi kesalahan konfigurasi atau masalah pada website. Kalau ternyata semua paket reseller Dracoola sudah include backup, lebih bagus dibuat lebih selling: "Ya. Reseller Hosting dilengkapi dengan fitur backup untuk membantu menjaga keamanan dan mengurangi risiko kehilangan data pelanggan.',
+            a: 'Ya. Reseller Hosting dilengkapi dengan fitur Backup Harian & Mingguan untuk membantu menjaga keamanan dan mengurangi risiko kehilangan data pelanggan.',
         },
         {
             q: 'Bagaimana jika bisnis saya berkembang?',

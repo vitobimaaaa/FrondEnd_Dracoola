@@ -1,4 +1,8 @@
+import { useState } from 'react';
+
 export default function SupportVideos() {
+    const [notice, setNotice] = useState('');
+
     const videos = [
         {
             id: 1,
@@ -6,25 +10,26 @@ export default function SupportVideos() {
             desc: 'Ikuti video tutorial langkah demi langkah untuk memilih spesifikasi server dan paket hosting yang tepat untuk kebutuhan bisnis Anda.',
             thumbnail: '/images/thumbnail.webp',
             badge: 'Creative YouTube',
-            url: 'https://youtu.be/8Pz21omzKYY?si=xOjSu3-ZUel6erdc'
+            url: 'https://youtu.be/8Pz21omzKYY?si=xOjSu3-ZUel6erdc',
         },
         {
             id: 2,
             title: 'Cara Memilih Hosting Terbaik Untuk Website Anda',
             desc: 'Ikuti video tutorial langkah demi langkah untuk memilih spesifikasi server dan paket hosting yang tepat untuk kebutuhan bisnis Anda.',
             thumbnail: '/images/thumbnail.webp',
-            badge: 'Creative YouTube',
-            url: 'https://www.youtube.com/watch?v=GANTI_ID_VIDEO_2'
+            badge: 'Segera Hadir',
+            url: null,
         },
         {
             id: 3,
             title: 'Cara Memilih Hosting Terbaik Untuk Website Anda',
             desc: 'Ikuti video tutorial langkah demi langkah untuk memilih spesifikasi server dan paket hosting yang tepat untuk kebutuhan bisnis Anda.',
             thumbnail: '/images/thumbnail.webp',
-            badge: 'Creative YouTube',
-            url: 'https://www.youtube.com/watch?v=GANTI_ID_VIDEO_3'
+            badge: 'Segera Hadir',
+            url: null,
         },
     ];
+
     return (
         <section className="support-videos-section">
             <div className="container">
@@ -48,17 +53,32 @@ export default function SupportVideos() {
                                     decoding="async"
                                 />
                                 <div className="video-thumb-overlay">
-                                    <a
-                                        href={video.url}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="video-play-btn"
-                                        aria-label={`Putar video ${video.title}`}
-                                    >
-                                        <svg viewBox="0 0 24 24" fill="currentColor">
-                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                                        </svg>
-                                    </a>
+                                    {video.url ? (
+                                        <a
+                                            href={video.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="video-play-btn"
+                                            aria-label={`Putar video ${video.title}`}
+                                        >
+                                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                            </svg>
+                                        </a>
+                                    ) : (
+                                        <button
+                                            type="button"
+                                            className="video-play-btn"
+                                            aria-label={`Video ${video.title} segera hadir`}
+                                            onClick={() =>
+                                                setNotice('Video tutorial tambahan sedang disiapkan dan akan segera tersedia.')
+                                            }
+                                        >
+                                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                            </svg>
+                                        </button>
+                                    )}
                                 </div>
                                 <span className="video-badge">{video.badge}</span>
                             </div>
@@ -71,9 +91,19 @@ export default function SupportVideos() {
                 </div>
 
                 <div className="support-center-cta">
-                    <a href="#" className="support-pill-btn">
+                    <a
+                        href="https://youtu.be/8Pz21omzKYY?si=xOjSu3-ZUel6erdc"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="support-pill-btn"
+                    >
                         Lihat Semua Video &rarr;
                     </a>
+                    {notice && (
+                        <p style={{ color: '#c29f73', fontSize: '0.88rem', marginTop: '12px' }}>
+                            {notice}
+                        </p>
+                    )}
                 </div>
             </div>
         </section>

@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import InputError from '@/components/UI/InputError';
 import InputLabel from '@/components/UI/InputLabel';
 import PrimaryButton from '@/components/UI/PrimaryButton';
 import TextInput from '@/components/UI/TextInput';

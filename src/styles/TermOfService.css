@@ -55,9 +55,6 @@
     color: #d4d4d8;
     margin-bottom: 16px; }
 
-.terms-body {
-    margin-top: 24px;}
-
 .terms-point {
     margin-bottom: 24px;}
 
@@ -93,7 +90,6 @@
     color: #ffffff;
     font-weight: 600;}
 
-/* untuk ukuran layar kecil */
 @media (max-width: 768px) {
     .terms-section {
         padding: 100px 15px 50px;}

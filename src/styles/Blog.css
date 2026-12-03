@@ -25,7 +25,6 @@
     margin-bottom: 28px;
 }
 
-/* Search Box */
 .blog-search-box {
     position: relative;
     max-width: 460px;
@@ -65,7 +64,6 @@
     pointer-events: none;
 }
 
-/* Filter Kategori */
 .blog-filter-wrap {
     display: flex;
     gap: 8px;
@@ -99,14 +97,12 @@
     font-weight: 700;
 }
 
-/* ---- Shared Container ---- */
 .blog-container {
     max-width: 1100px;
     margin: 0 auto;
     padding: 0 24px;
 }
 
-/* ---- Artikel Populer ---- */
 .blog-populer-section {
     padding: 20px 0 50px;
 }
@@ -142,7 +138,6 @@
 }
 .blog-lihat-semua:hover { color: #d4af37; }
 
-/* Grid Populer */
 .blog-populer-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -225,7 +220,6 @@
     color: #c29f73;
 }
 
-/* ---- Artikel Terbaru + Sidebar ---- */
 .blog-terbaru-section {
     padding: 10px 0 80px;
 }
@@ -236,7 +230,6 @@
     align-items: start;
 }
 
-/* Kolom Kiri */
 .blog-terbaru-title {
     font-family: 'Averia Serif Libre', serif;
     font-size: 1.3rem;
@@ -309,7 +302,6 @@
     overflow: hidden;
 }
 
-/* Sidebar */
 .blog-sidebar {
     position: sticky;
     top: 90px;
@@ -354,10 +346,6 @@
     flex-wrap: wrap;
 }
 
-/* Re-use classes dari ContactUs.css:
-   .btn-live-chat, .contact-online-badge, .online-dot
-   sudah tersedia global — tidak perlu duplikasi */
-
 @media (max-width: 768px) {
     .blog-hero { padding: 95px 0 36px; }
     .blog-container { padding: 0 16px; }
@@ -373,4 +361,16 @@
     .blog-card-thumb { height: 185px; }
     .blog-item { align-items: stretch; }
     .blog-item-thumb { width: 90px; height: 100%; min-height: 100px; }
+}
+.blog-empty-state {
+    background: rgba(20, 20, 20, 0.65);
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 32px 20px;
+    text-align: center;
+    color: #c8c5b5;
+}
+.blog-empty-state p {
+    margin-bottom: 14px;
+    font-size: 0.92rem;
 }

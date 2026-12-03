@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-export default function DomainFAQ({ faqs }) {
+export default function DomainFAQ() {
     const [openIndex, setOpenIndex] = useState(null);
 
     const defaultFAQs = [

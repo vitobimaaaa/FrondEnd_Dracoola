@@ -79,7 +79,6 @@
 }
 .footer-address a:hover {
     color: #bfa674;}
-/** fleksibel di hp atau tablet**/
 @media (max-width: 1024px) {
     .footer-inner {
         width: 100%;

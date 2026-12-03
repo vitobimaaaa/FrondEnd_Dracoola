@@ -65,7 +65,17 @@ export default function WhyDracoola() {
                             </div>
 
                             <div className="why-banner-action">
-                                <button className="register-now-btn">
+                                <button
+                                    type="button"
+                                    className="register-now-btn"
+                                    onClick={() => {
+                                        const input = document.querySelector('.domain-hero-form input');
+                                        if (input) {
+                                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                                            setTimeout(() => input.focus({ preventScroll: true }), 300);
+                                        }
+                                    }}
+                                >
                                     Registrasi Sekarang
                                     <svg
                                         viewBox="0 0 24 24"

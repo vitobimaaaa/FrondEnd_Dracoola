@@ -31,15 +31,6 @@
     color: var(--gold-primary);
 }
 
-.support-breadcrumb-sep {
-    color: #555555;
-}
-
-.support-breadcrumb-current {
-    color: var(--gold-primary);
-    font-weight: 500;
-}
-
 .support-hero-title {
     font-family: 'Passion One', serif;
     font-size: 3.5rem;

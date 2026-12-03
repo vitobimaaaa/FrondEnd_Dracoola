@@ -34,7 +34,7 @@ export default function HostingFAQ({ faqs }) {
         },
         {
             question: 'Apakah website saya bisa dibackup?',
-            answer: 'Ketersediaan dan frekuensi backup mengikuti fitur pada paket hosting yang kamu pilih. Backup sangat berguna sebagai langkah perlindungan apabila terjadi kesalahan konfigurasi, kehilangan data, atau masalah pada website. Catatan: Kalau Dracoola memang punya fitur Daily Backup di semua paket, bagian ini sebaiknya dibuat lebih tegas: "Ya. Website kamu mendapatkan fitur Daily Backup sehingga data dapat dicadangkan secara berkala dan membantu meminimalkan risiko kehilangan data."',
+            answer: 'Ya. Website kamu mendapatkan fitur Daily Backup sehingga data dapat dicadangkan secara berkala dan membantu meminimalkan risiko kehilangan data.',
         },
         {
             question: 'Apakah bisa memindahkan website dari penyedia hosting lain ke Dracoola?',

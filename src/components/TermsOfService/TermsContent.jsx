@@ -18,11 +18,11 @@ export default function TermsContent() {
                     <div className="terms-card">
                         <h2 className="terms-card-heading">DRACOOLA TOS</h2>
                         <div className="terms-intro"></div>
-                        <p>Kebijakan yang berikan Dracoola berlaku sebagai penyedia jasa layanan. 
-                            Calon dan pelanggan Dracoola diwajibkan memahami dan menyetujui kebijakan ini?
+                        <p>Kebijakan yang diberikan Dracoola berlaku sebagai penyedia jasa layanan. 
+                            Calon dan pelanggan Dracoola diwajibkan memahami dan menyetujui kebijakan ini.
                         </p>  
-                        <p>Kebijakan ini kami buat sedikian rupa demi kepentingan bersama, 
-                            juga demi kepentingan keamanandan keleluasaan pelanggan dalammenggunakan layanan Dracoola.
+                        <p>Kebijakan ini kami buat sedemikian rupa demi kepentingan bersama, 
+                            juga demi kepentingan keamanan dan keleluasaan pelanggan dalam menggunakan layanan Dracoola.
                         </p>
                         <p>Dracoola setuju untuk memberikan layanan kepada pelanggan yang telah menyetujui kebijakan ini.
                             Pengguna layanan pelanggan setuju dan menerima ketentuan layanan Dracoola.
@@ -30,7 +30,7 @@ export default function TermsContent() {
 
                     <div className="terms-point">
                         <h3 className="terms-point-heading">1. Pengungkapan (Disclosure)</h3>
-                        <p>Kebijakan penggunakan yang diterima (AUP) dibuat khusus agar layanan kami
+                        <p>Kebijakan penggunaan yang diterima (AUP) dibuat khusus agar layanan kami
                         tidak digunakan untuk kegiatan ilegal. Oleh karena itu, Pelanggan setuju bahwa
                         Dracoola dapat mengungkapkan setiap nama dan informasi Pelanggan, histori, penggunaan
                         akun dan lainnya kepada penegak hukum yang membuat permintaan tertulis tanpa
@@ -40,7 +40,7 @@ export default function TermsContent() {
                     </div>
 
                     <div className="terms-point">
-                        <h3 className="terms-point-title">2.Tarif Layanan / Pricing Services</h3>
+                        <h3 className="terms-point-title">2. Tarif Layanan / Pricing Services</h3>
                         <p>Pelanggan mengerti bahwa sifat dan tarif layanan telah diinformasikan kepada pelanggan.
                             Pelanggan mengerti bahwa Dracoola dapat mengubah biaya dari waktu ke waktu
                         </p>
@@ -48,8 +48,8 @@ export default function TermsContent() {
 
                     <div className="terms-point">
                         <h3 className="terms-point-title">3. Pembayaran dan biaya / Fees policy</h3>
-                        <p>Layanan kami aktifkan setelah hari menerima pembayaran dari pelanggan dan jumlah sesuai dengan biaya yang ditagihkan.
-                            Layanan akan di nonaktifkan jika melewati 7 hari dari masa tenggat waktu. Jika pelanggan ingin membatalkan layanan,
+                        <p>Layanan kami aktifkan setelah menerima pembayaran dari pelanggan dan jumlah sesuai dengan biaya yang ditagihkan.
+                            Layanan akan dinonaktifkan jika melewati 7 hari dari masa tenggat waktu. Jika pelanggan ingin membatalkan layanan,
                             silakan mengikuti prosedur pembatalan layanan yang tertulis pada halaman ini
                         </p>
                     </div>

@@ -8,7 +8,7 @@ export default function SupportArticles() {
             excerpt:
                 'Panduan lengkap mempertimbangkan kapasitas disk, RAM, lokasi server SSD NVMe, serta fitur keamanan cPanel untuk menjamin performa website Anda.',
             date: '1 Juni 2026',
-            link: '#',
+            link: '/blog',
         },
         {
             id: 2,
@@ -16,7 +16,7 @@ export default function SupportArticles() {
             excerpt:
                 'Panduan lengkap mempertimbangkan kapasitas disk, RAM, lokasi server SSD NVMe, serta fitur keamanan cPanel untuk menjamin performa website Anda.',
             date: '5 Juni 2026',
-            link: '#',
+            link: '/blog',
         },
         {
             id: 3,
@@ -24,7 +24,7 @@ export default function SupportArticles() {
             excerpt:
                 'Panduan lengkap mempertimbangkan kapasitas disk, RAM, lokasi server SSD NVMe, serta fitur keamanan cPanel untuk menjamin performa website Anda.',
             date: '7 Juni 2026',
-            link: '#',
+            link: '/blog',
         },
     ];
 
@@ -54,18 +54,18 @@ export default function SupportArticles() {
                             <p className="article-card-text">{article.excerpt}</p>
                             <div className="article-card-footer">
                                 <span className="article-card-date">{article.date}</span>
-                                <a href={article.link} className="article-read-more">
+                                <Link to={article.link} className="article-read-more">
                                     Baca Selengkapnya &rarr;
-                                </a>
+                                </Link>
                             </div>
                         </article>
                     ))}
                 </div>
 
                 <div className="support-center-cta">
-                    <a href="#" className="support-pill-btn">
+                    <Link to="/blog" className="support-pill-btn">
                         Lihat Semua Artikel &rarr;
-                    </a>
+                    </Link>
                 </div>
             </div>
         </section>

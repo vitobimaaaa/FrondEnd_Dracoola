@@ -41,10 +41,6 @@
     width: auto;
 }
 
-.navbar-logo .logo-icon {
-    font-size: 1.8rem;
-}
-
 .navbar-menu {
     display: flex;
     align-items: center;

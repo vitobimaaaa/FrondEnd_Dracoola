@@ -3,15 +3,17 @@ import { useState } from 'react';
 export default function DomainSearch() {
     const [domain, setDomain] = useState('');
     const [extension, setExtension] = useState('.com');
+    const [error, setError] = useState('');
 
     const handleSearch = (e) => {
         e.preventDefault();
         
         const trimmed = domain.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '');
         if (!trimmed) {
-            alert('Silakan masukkan nama domain Anda.');
+            setError('Silakan masukkan nama domain Anda.');
             return;
         }
+        setError('');
 
         let sld = trimmed;
         let tld = extension.replace(/^\./, '');
@@ -86,7 +88,10 @@ export default function DomainSearch() {
                                 type="text"
                                 placeholder="Masukan nama domain anda"
                                 value={domain}
-                                onChange={(e) => setDomain(e.target.value)}
+                                onChange={(e) => {
+                                    setDomain(e.target.value);
+                                    if (error) setError('');
+                                }}
                             />
                             <div className="search-select-wrapper">
                                 <select
@@ -117,6 +122,11 @@ export default function DomainSearch() {
                             Cari Domain
                         </button>
                     </form>
+                    {error && (
+                        <p className="search-error-msg" role="alert">
+                            {error}
+                        </p>
+                    )}
 
                     <div className="extensions-grid">
                         {popularExtensions.map((item, index) => (

@@ -8,10 +8,9 @@ import PremiumFeatures from '@/components/PageDomain/FiturPremium';
 import DomainProtection from '@/components/PageDomain/PageProtection';
 import DomainGuide from '@/components/PageDomain/PanduanSyarat';
 import DomainFAQ from '@/components/PageDomain/DomainFAQ';
-import { domainPricing, domainFAQs } from '@/data/domainData';
 import '@/styles/DomainPage.css';
 
-export default function Domain({ domains = domainPricing, faqs = domainFAQs }) {
+export default function Domain() {
     useEffect(() => {
         document.title = 'Domain Murah - Registrasi Domain Terpercaya | Dracoola';
     }, []);
@@ -22,11 +21,11 @@ export default function Domain({ domains = domainPricing, faqs = domainFAQs }) {
             <div className="main-content-bg">
                 <DomainPromo />
                 <PremiumFeatures />
-                <DomainPricing domains={domains} />
+                <DomainPricing />
                 <WhyDracoola />
                 <DomainProtection />
                 <DomainGuide />
-                <DomainFAQ faqs={faqs} />
+                <DomainFAQ />
             </div>
         </MainLayout>
     );

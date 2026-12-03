@@ -1,81 +1,88 @@
 const ARTIKEL_TERBARU = [
     {
         id: 1,
-        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 1] Taruh file gambar di folder public/images/
-        tag: 'KEAMANAN',                         // <-- [UBAH KATEGORI/TAG 1]
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', // <-- [UBAH JUDUL 1]
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 1]
-        views: '1.2 ribu',                       // <-- [UBAH JUMLAH VIEW 1]
-        tanggal: '20 Maret 2026',                 // <-- [UBAH TANGGAL 1]
-        baca: '7 mnt baca',                       // <-- [UBAH ESTIMASI WAKTU BACA 1]
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
     {
         id: 2,
-        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 2]
-        tag: 'KEAMANAN',                         // <-- [UBAH KATEGORI/TAG 2]
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', // <-- [UBAH JUDUL 2]
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 2]
-        views: '1.2 ribu',                       // <-- [UBAH JUMLAH VIEW 2]
-        tanggal: '20 Maret 2026',                 // <-- [UBAH TANGGAL 2]
-        baca: '7 mnt baca',                       // <-- [UBAH ESTIMASI WAKTU BACA 2]
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
     {
         id: 3,
-        thumbnail: '/images/article-hosting.webp', // <-- [UBAH GAMBAR 3]
-        tag: 'KEAMANAN',                         // <-- [UBAH KATEGORI/TAG 3]
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', // <-- [UBAH JUDUL 3]
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 3]
-        views: '1.2 ribu',                       // <-- [UBAH JUMLAH VIEW 3]
-        tanggal: '20 Maret 2026',                 // <-- [UBAH TANGGAL 3]
-        baca: '7 mnt baca',                       // <-- [UBAH ESTIMASI WAKTU BACA 3]
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
     {
         id: 4,
-        thumbnail: '/images/article-hosting.webp', 
-        tag: 'KEAMANAN',                         
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 4]
-        views: '1.2 ribu',                       
-        tanggal: '20 Maret 2026',                
-        baca: '7 mnt baca',                       
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
     {
         id: 5,
-        thumbnail: '/images/article-hosting.webp', 
-        tag: 'KEAMANAN',                         
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 5]
-        views: '1.2 ribu',                       
-        tanggal: '20 Maret 2026',                 
-        baca: '7 mnt baca',                       
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
     {
         id: 6,
         thumbnail: '/images/article-hosting.webp',
-        tag: 'KEAMANAN',                         
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 6]
-        views: '1.2 ribu',                       
-        tanggal: '20 Maret 2026',                
-        baca: '7 mnt baca',                       
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
     {
         id: 7,
-        thumbnail: '/images/article-hosting.webp', 
-        tag: 'KEAMANAN',                         
-        judul: '10 Cara meningkatkan keamanan website dari serangan hacker', 
-        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.', // <-- [UBAH RINGKASAN 7]
-        views: '1.2 ribu',                       
-        tanggal: '20 Maret 2026',                 
-        baca: '7 mnt baca',                       
+        thumbnail: '/images/article-hosting.webp',
+        tag: 'KEAMANAN',
+        judul: '10 Cara meningkatkan keamanan website dari serangan hacker',
+        ringkasan: 'Pelajari langkah-langkah ampuh untuk melindungi website Anda dari ancaman siber dan berbagai serangan hacker yang kian canggih dan terus berkembang.',
+        views: '1.2 ribu',
+        tanggal: '20 Maret 2026',
+        baca: '7 mnt baca',
     },
-    // Kalau mau tambah artikel ke-8, copy 1 blok { id: 7 ... }, paste di bawah sini,
-    // lalu ganti id jadi 8 dan isi tulisan artikel barunya.
 ];
 
-export default function ArticleTerbaru(){
+export default function ArticleTerbaru({ search = '', aktif = 'Semua Artikel', onResetFilter }) {
+    const q = search.trim().toLowerCase();
+    const k = aktif.toLowerCase();
+    const filtered = ARTIKEL_TERBARU.filter((a) => {
+        const text = `${a.tag} ${a.judul} ${a.ringkasan}`.toLowerCase();
+        const matchSearch = !q || text.includes(q);
+        const matchKategori = aktif === 'Semua Artikel' || a.tag.toLowerCase() === k || text.includes(k);
+        return matchSearch && matchKategori;
+    });
+
     return(
-        <section className="blog-terbaru-section">
+        <section className="blog-terbaru-section" id="artikel-terbaru">
             <div className="blog-container">
                 <div className="blog-terbaru-layout">
 
@@ -92,7 +99,17 @@ export default function ArticleTerbaru(){
                         </h2>
 
                         <div className="blog-terbaru-list">
-                            {ARTIKEL_TERBARU.map(a => (
+                            {filtered.length === 0 ? (
+                                <div className="blog-empty-state">
+                                    <p>Tidak ada artikel yang cocok dengan pencarian atau kategori ini.</p>
+                                    {onResetFilter && (
+                                        <button type="button" className="blog-filter-btn aktif" onClick={onResetFilter}>
+                                            Tampilkan Semua Artikel
+                                        </button>
+                                    )}
+                                </div>
+                            ) : (
+                                filtered.map(a => (
                                 <article key={a.id} className="blog-item">
                                     <div className="blog-item-thumb-wrap">
                                         <img src={a.thumbnail} alt={a.judul} className="blog-item-thumb" loading="lazy" decoding="async" />
@@ -128,7 +145,8 @@ export default function ArticleTerbaru(){
                                         </div>
                                     </div>
                                 </article>
-                            ))}
+                                ))
+                            )}
                         </div>
                     </div>
 

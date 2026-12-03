@@ -2,17 +2,19 @@ import { useState } from 'react';
 
 export default function DomainHero() {
     const [domain, setDomain] = useState('');
+    const [error, setError] = useState('');
 
     const handleSearch = (e) => {
         e.preventDefault();
         
         const trimmed = domain.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '');
         if (!trimmed) {
-            alert('Silakan masukkan nama domain yang ingin Anda cari.');
+            setError('Silakan masukkan nama domain yang ingin Anda cari.');
             return;
         }
+        setError('');
         let sld = trimmed;
-        let tld = 'com'; // default kalo client tidak ngetik ekstensi
+        let tld = 'com';
 
         const multiPartTlds = ['co.id', 'web.id', 'my.id', 'ac.id', 'sch.id', 'or.id', 'biz.id', 'ai.id'];
         let matchedMulti = false;
@@ -31,7 +33,6 @@ export default function DomainHero() {
                 tld = trimmed.slice(dotIdx + 1);
             }
         }
-        // ini kirim POST secara otomatis ke sistem pengecekan asli web Dracoolanya (spincheck.php).
         const form = document.createElement('form');
         form.method = 'POST';
         form.action = 'https://www.dracoola.com/spincheck.php';
@@ -61,6 +62,7 @@ export default function DomainHero() {
     };
 
     const handleExtClick = (ext) => {
+        setError('');
         const cleanExt = ext.startsWith('.') ? ext : `.${ext}`;
         if (!domain.trim()) {
             setDomain(`namadomain${cleanExt}`);
@@ -89,13 +91,21 @@ export default function DomainHero() {
                                 type="text"
                                 placeholder="Masukan Nama Domain Anda"
                                 value={domain}
-                                onChange={(e) => setDomain(e.target.value)}
+                                onChange={(e) => {
+                                    setDomain(e.target.value);
+                                    if (error) setError('');
+                                }}
                             />
                         </div>
                         <button type="submit" className="btn btn-primary domain-hero-btn">
                             Temukan Domain
                         </button>
                     </form>
+                    {error && (
+                        <p className="search-error-msg domain-hero-error" role="alert">
+                            {error}
+                        </p>
+                    )}
 
                     <div className="popular-extensions-list">
                         <span className="popular-ext-label">Ekstensi Populer:</span>

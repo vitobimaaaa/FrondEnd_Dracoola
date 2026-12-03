@@ -159,17 +159,6 @@ img {
     }
 }
 
-.animate-on-scroll {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1), transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.animate-on-scroll.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
 .main-content-bg {
     position: relative;
     clip-path: inset(0);
@@ -211,7 +200,6 @@ img {
 .main-content-bg .premium-section,
 .main-content-bg .protection-section,
 .main-content-bg .guide-section,
-.main-content-bg .faq-section,
 .main-content-bg .hosting-faq-section,
 .main-content-bg .domain-faq-section,
 .main-content-bg .support-hero,
@@ -220,17 +208,4 @@ img {
 .main-content-bg .support-tech-section,
 .main-content-bg .support-faq-section {
     background: transparent !important;
-}
-
-.page-transition {
-    transition: opacity 0.25s ease-in-out;
-    will-change: opacity;
-}
-
-.page-transition.is-leaving {
-    opacity: 0;
-}
-
-.page-transition.is-entering {
-    opacity: 1;
 }

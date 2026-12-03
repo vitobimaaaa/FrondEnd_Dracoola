@@ -372,7 +372,7 @@
 
 .pricing-table.new-style .domain-price {
     font-weight: 600;
-    color: #d5b885; /* Ubah kode warna harga di sini */
+    color: #d5b885;
 }
 
 .pricing-footer {
@@ -611,17 +611,6 @@
     font-size: 0.75rem;
     color: #777;
     line-height: 1.5;
-    margin: 0;
-}
-
-.premium-footer-note {
-    text-align: center;
-}
-
-.premium-footer-note p {
-    font-size: 0.85rem;
-    color: #555;
-    font-style: italic;
     margin: 0;
 }
 

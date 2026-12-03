@@ -122,7 +122,7 @@ export default function Login() {
                 </span>
                 Ingat saya
               </label>
-              <Link to="/forgot-password" className="link">
+              <Link to="/contact" className="link">
                 Lupa kata sandi?
               </Link>
             </div>
